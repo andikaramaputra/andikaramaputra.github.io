@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id" class="scroll-smooth dark">
   <head>
     <meta charset="utf-8" />
@@ -10,7 +10,10 @@
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
 
     <!-- Icons -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
@@ -20,54 +23,54 @@
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
       tailwind.config = {
-        darkMode: 'class',
+        darkMode: "class",
         theme: {
           extend: {
             colors: {
               cyber: {
-                950: '#060B17',
-                900: '#0B1329',
-                850: '#0F1A38',
-                800: '#15244C',
-                700: '#1E3266',
-                border: '#1E2D54',
+                950: "#060B17",
+                900: "#0B1329",
+                850: "#0F1A38",
+                800: "#15244C",
+                700: "#1E3266",
+                border: "#1E2D54",
               },
               neon: {
-                cyan: '#06B6D4',
-                amber: '#F59E0B',
-                indigo: '#6366F1',
-                emerald: '#10B981',
-                rose: '#F43F5E'
-              }
+                cyan: "#06B6D4",
+                amber: "#F59E0B",
+                indigo: "#6366F1",
+                emerald: "#10B981",
+                rose: "#F43F5E",
+              },
             },
             fontFamily: {
-              sans: ['Plus Jakarta Sans', 'sans-serif'],
-              display: ['Outfit', 'sans-serif'],
-              mono: ['Fira Code', 'monospace'],
+              sans: ["Plus Jakarta Sans", "sans-serif"],
+              display: ["Outfit", "sans-serif"],
+              mono: ["Fira Code", "monospace"],
             },
             animation: {
-              'pulse-glow': 'pulseGlow 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
-              'float-slow': 'floatSlow 5s ease-in-out infinite',
-              'scanline': 'scanline 8s linear infinite',
-              'gradient-shift': 'gradientShift 8s ease infinite',
+              "pulse-glow": "pulseGlow 3s cubic-bezier(0.4, 0, 0.6, 1) infinite",
+              "float-slow": "floatSlow 5s ease-in-out infinite",
+              scanline: "scanline 8s linear infinite",
+              "gradient-shift": "gradientShift 8s ease infinite",
             },
             keyframes: {
               pulseGlow: {
-                '0%, 100%': { opacity: '0.6', filter: 'drop-shadow(0 0 15px rgba(6, 182, 212, 0.4))' },
-                '50%': { opacity: '1', filter: 'drop-shadow(0 0 25px rgba(245, 158, 11, 0.6))' },
+                "0%, 100%": { opacity: "0.6", filter: "drop-shadow(0 0 15px rgba(6, 182, 212, 0.4))" },
+                "50%": { opacity: "1", filter: "drop-shadow(0 0 25px rgba(245, 158, 11, 0.6))" },
               },
               floatSlow: {
-                '0%, 100%': { transform: 'translateY(0px)' },
-                '50%': { transform: 'translateY(-10px)' },
+                "0%, 100%": { transform: "translateY(0px)" },
+                "50%": { transform: "translateY(-10px)" },
               },
               gradientShift: {
-                '0%, 100%': { 'background-position': '0% 50%' },
-                '50%': { 'background-position': '100% 50%' }
-              }
-            }
-          }
-        }
-      }
+                "0%, 100%": { "background-position": "0% 50%" },
+                "50%": { "background-position": "100% 50%" },
+              },
+            },
+          },
+        },
+      };
     </script>
 
     <!-- Custom CSS Styles -->
@@ -78,22 +81,20 @@
         height: 6px;
       }
       ::-webkit-scrollbar-track {
-        background: #060B17;
+        background: #060b17;
       }
       ::-webkit-scrollbar-thumb {
-        background: #1E2D54;
+        background: #1e2d54;
         border-radius: 9999px;
       }
       ::-webkit-scrollbar-thumb:hover {
-        background: #06B6D4;
+        background: #06b6d4;
       }
 
       /* Cyber Background Grid & Dots */
       .bg-cyber-grid {
         background-size: 40px 40px;
-        background-image: 
-          linear-gradient(to right, rgba(30, 45, 84, 0.18) 1px, transparent 1px),
-          linear-gradient(to bottom, rgba(30, 45, 84, 0.18) 1px, transparent 1px);
+        background-image: linear-gradient(to right, rgba(30, 45, 84, 0.18) 1px, transparent 1px), linear-gradient(to bottom, rgba(30, 45, 84, 0.18) 1px, transparent 1px);
       }
 
       /* Glassmorphism Bento System */
@@ -124,7 +125,7 @@
 
       /* Gradient Text Utility */
       .text-gradient-cyber {
-        background: linear-gradient(135deg, #06B6D4 0%, #38BDF8 35%, #F59E0B 70%, #6366F1 100%);
+        background: linear-gradient(135deg, #06b6d4 0%, #38bdf8 35%, #f59e0b 70%, #6366f1 100%);
         background-size: 200% auto;
         -webkit-background-clip: text;
         -webkit-text-fill-color: transparent;
@@ -136,7 +137,7 @@
         width: 4px;
       }
       .terminal-scroll::-webkit-scrollbar-thumb {
-        background: #06B6D4;
+        background: #06b6d4;
       }
 
       /* Terminal Cursor */
@@ -144,19 +145,23 @@
         display: inline-block;
         width: 8px;
         height: 1.1em;
-        background-color: #06B6D4;
+        background-color: #06b6d4;
         margin-left: 4px;
         animation: blinkCursor 0.8s infinite;
         vertical-align: middle;
       }
       @keyframes blinkCursor {
-        0%, 100% { opacity: 1; }
-        50% { opacity: 0; }
+        0%,
+        100% {
+          opacity: 1;
+        }
+        50% {
+          opacity: 0;
+        }
       }
     </style>
   </head>
   <body class="bg-cyber-950 text-slate-200 font-sans antialiased selection:bg-neon-cyan selection:text-cyber-950 min-h-screen overflow-x-hidden bg-cyber-grid relative">
-
     <!-- Ambient Glowing Orbs Background -->
     <div class="fixed top-10 left-1/4 w-[500px] h-[500px] bg-neon-cyan/10 rounded-full blur-[140px] pointer-events-none -z-10 animate-pulse"></div>
     <div class="fixed bottom-10 right-1/4 w-[500px] h-[500px] bg-neon-amber/10 rounded-full blur-[140px] pointer-events-none -z-10 animate-pulse"></div>
@@ -165,14 +170,11 @@
     <!-- FUTURISTIC NAVBAR -->
     <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 py-4 px-4 sm:px-8">
       <div class="max-w-7xl mx-auto glass-bento rounded-2xl px-5 py-3 flex items-center justify-between border-cyber-border">
-        
         <!-- Logo & Live Status -->
         <a href="#" class="flex items-center gap-3 group">
           <div class="relative">
             <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-neon-cyan via-indigo-500 to-neon-amber p-[1.5px] group-hover:rotate-6 transition-transform duration-300">
-              <div class="w-full h-full bg-cyber-950 rounded-[10px] flex items-center justify-center text-white font-display font-extrabold text-lg">
-                AR
-              </div>
+              <div class="w-full h-full bg-cyber-950 rounded-[10px] flex items-center justify-center text-white font-display font-extrabold text-lg">AR</div>
             </div>
             <!-- Status Dot -->
             <span class="absolute -top-1 -right-1 flex h-3.5 w-3.5">
@@ -197,11 +199,18 @@
           <a href="#projects" class="px-3.5 py-1.5 text-xs font-semibold text-slate-300 hover:text-neon-cyan transition-colors rounded-xl hover:bg-cyber-800/60">Projects</a>
           <a href="#experience" class="px-3.5 py-1.5 text-xs font-semibold text-slate-300 hover:text-neon-cyan transition-colors rounded-xl hover:bg-cyber-800/60">Experience</a>
           <a href="#education" class="px-3.5 py-1.5 text-xs font-semibold text-slate-300 hover:text-neon-cyan transition-colors rounded-xl hover:bg-cyber-800/60">Education</a>
-          
-          <a href="assets/Andika Rama Putra-resume (1).pdf" target="_blank" class="ml-2 px-3.5 py-1.5 text-xs font-semibold text-neon-cyan bg-neon-cyan/10 hover:bg-neon-cyan/20 border border-neon-cyan/30 rounded-xl transition-all flex items-center gap-1.5">
+
+          <a
+            href="assets/Andika Rama Putra - Resume (English).pdf"
+            target="_blank"
+            class="ml-2 px-3.5 py-1.5 text-xs font-semibold text-neon-cyan bg-neon-cyan/10 hover:bg-neon-cyan/20 border border-neon-cyan/30 rounded-xl transition-all flex items-center gap-1.5"
+          >
             <i class="bi bi-file-earmark-arrow-down-fill"></i> Resume
           </a>
-          <a href="#contact" class="px-4 py-1.5 text-xs font-bold text-cyber-950 bg-neon-amber hover:bg-amber-400 rounded-xl transition-all shadow-md shadow-neon-amber/20 hover:scale-105">
+          <a
+            href="#contact"
+            class="px-4 py-1.5 text-xs font-bold text-cyber-950 bg-neon-amber hover:bg-amber-400 rounded-xl transition-all shadow-md shadow-neon-amber/20 hover:scale-105"
+          >
             Hire Me
           </a>
         </div>
@@ -210,7 +219,6 @@
         <button id="mobileMenuBtn" class="md:hidden p-2 rounded-xl text-slate-300 hover:text-white hover:bg-cyber-800 focus:outline-none">
           <i class="bi bi-filter-right text-2xl" id="menuToggleIcon"></i>
         </button>
-
       </div>
 
       <!-- Mobile Menu Dropdown -->
@@ -221,12 +229,14 @@
         <a href="#experience" class="mobile-link block px-4 py-2 text-xs font-semibold text-slate-300 hover:text-neon-cyan hover:bg-cyber-800 rounded-xl">Experience</a>
         <a href="#education" class="mobile-link block px-4 py-2 text-xs font-semibold text-slate-300 hover:text-neon-cyan hover:bg-cyber-800 rounded-xl">Education</a>
         <div class="pt-2 flex gap-2">
-          <a href="assets/Andika Rama Putra-resume (1).pdf" target="_blank" class="flex-1 text-center py-2 text-xs font-bold text-neon-cyan bg-neon-cyan/10 border border-neon-cyan/30 rounded-xl">
+          <a
+            href="assets/Andika Rama Putra-resume (1).pdf"
+            target="_blank"
+            class="flex-1 text-center py-2 text-xs font-bold text-neon-cyan bg-neon-cyan/10 border border-neon-cyan/30 rounded-xl"
+          >
             Resume PDF
           </a>
-          <a href="#contact" class="flex-1 text-center py-2 text-xs font-bold text-cyber-950 bg-neon-amber rounded-xl">
-            Contact
-          </a>
+          <a href="#contact" class="flex-1 text-center py-2 text-xs font-bold text-cyber-950 bg-neon-amber rounded-xl"> Contact </a>
         </div>
       </div>
     </nav>
@@ -234,12 +244,9 @@
     <!-- HERO SECTION WITH INTERACTIVE CLI ENGINE -->
     <section class="relative min-h-screen pt-32 pb-16 flex items-center">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
-        
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-          
           <!-- Hero Text Box (Col 6) -->
           <div class="lg:col-span-6 space-y-6">
-            
             <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-cyber-900 border border-cyber-border text-xs font-mono text-neon-cyan shadow-inner">
               <i class="bi bi-terminal-fill text-neon-amber"></i>
               <span>SYSTEM_STATUS: ONLINE & OPERATIONAL</span>
@@ -257,15 +264,22 @@
             </div>
 
             <p class="text-sm sm:text-base text-slate-300 leading-relaxed max-w-xl">
-              Software & Computer Engineer with deep expertise in system analysis, Helpdesk tier-2 support, live network/service monitoring, and hardware diagnostics to ensure enterprise SLA compliance.
+              Software & Computer Engineer with deep expertise in system analysis, Helpdesk tier-2 support, live network/service monitoring, and hardware diagnostics to ensure
+              enterprise SLA compliance.
             </p>
 
             <!-- CTA Buttons -->
             <div class="flex flex-wrap items-center gap-3 pt-2">
-              <a href="#projects" class="px-6 py-3 rounded-xl font-bold text-xs text-cyber-950 bg-neon-amber hover:bg-amber-400 transition-all shadow-lg shadow-neon-amber/20 flex items-center gap-2 hover:-translate-y-0.5">
+              <a
+                href="#projects"
+                class="px-6 py-3 rounded-xl font-bold text-xs text-cyber-950 bg-neon-amber hover:bg-amber-400 transition-all shadow-lg shadow-neon-amber/20 flex items-center gap-2 hover:-translate-y-0.5"
+              >
                 <i class="bi bi-stack"></i> Explore Portfolio
               </a>
-              <button onclick="scrollToCLI()" class="px-6 py-3 rounded-xl font-mono text-xs font-semibold text-neon-cyan glass-bento border-neon-cyan/30 hover:bg-neon-cyan/10 transition-all flex items-center gap-2">
+              <button
+                onclick="scrollToCLI()"
+                class="px-6 py-3 rounded-xl font-mono text-xs font-semibold text-neon-cyan glass-bento border-neon-cyan/30 hover:bg-neon-cyan/10 transition-all flex items-center gap-2"
+              >
                 <i class="bi bi-terminal"></i> Launch CLI Shell
               </button>
             </div>
@@ -285,13 +299,11 @@
                 <p class="text-xs font-bold text-white mt-0.5"><i class="bi bi-award text-neon-emerald mr-1"></i>S.T. Informatics</p>
               </div>
             </div>
-
           </div>
 
           <!-- Interactive CLI Terminal Engine Widget (Col 6) -->
           <div id="cliSection" class="lg:col-span-6">
             <div class="glass-bento rounded-2xl overflow-hidden border-cyber-border shadow-2xl relative group">
-              
               <!-- Terminal Header Bar -->
               <div class="bg-cyber-900/90 px-4 py-3 border-b border-cyber-border flex items-center justify-between">
                 <div class="flex items-center gap-2">
@@ -306,10 +318,18 @@
               <!-- Terminal Quick Command Shortcuts Bar -->
               <div class="bg-cyber-950/80 px-3 py-2 border-b border-cyber-border/60 flex flex-wrap gap-1.5 text-[11px] font-mono">
                 <span class="text-slate-400 self-center mr-1">Quick Run:</span>
-                <button onclick="runCommand('about')" class="px-2 py-0.5 rounded bg-cyber-800 text-neon-cyan hover:bg-neon-cyan hover:text-cyber-950 transition-colors">about</button>
-                <button onclick="runCommand('skills')" class="px-2 py-0.5 rounded bg-cyber-800 text-neon-amber hover:bg-neon-amber hover:text-cyber-950 transition-colors">skills</button>
-                <button onclick="runCommand('experience')" class="px-2 py-0.5 rounded bg-cyber-800 text-neon-indigo hover:bg-neon-indigo hover:text-white transition-colors">exp</button>
-                <button onclick="runCommand('projects')" class="px-2 py-0.5 rounded bg-cyber-800 text-neon-emerald hover:bg-neon-emerald hover:text-cyber-950 transition-colors">projects</button>
+                <button onclick="runCommand('about')" class="px-2 py-0.5 rounded bg-cyber-800 text-neon-cyan hover:bg-neon-cyan hover:text-cyber-950 transition-colors">
+                  about
+                </button>
+                <button onclick="runCommand('skills')" class="px-2 py-0.5 rounded bg-cyber-800 text-neon-amber hover:bg-neon-amber hover:text-cyber-950 transition-colors">
+                  skills
+                </button>
+                <button onclick="runCommand('experience')" class="px-2 py-0.5 rounded bg-cyber-800 text-neon-indigo hover:bg-neon-indigo hover:text-white transition-colors">
+                  exp
+                </button>
+                <button onclick="runCommand('projects')" class="px-2 py-0.5 rounded bg-cyber-800 text-neon-emerald hover:bg-neon-emerald hover:text-cyber-950 transition-colors">
+                  projects
+                </button>
                 <button onclick="runCommand('clear')" class="px-2 py-0.5 rounded bg-cyber-800 text-slate-400 hover:text-white transition-colors">clear</button>
               </div>
 
@@ -323,30 +343,26 @@
               <!-- Terminal Input Prompt -->
               <form id="terminalForm" onsubmit="handleTerminalSubmit(event)" class="bg-cyber-900 px-4 py-3 border-t border-cyber-border flex items-center gap-2">
                 <span class="text-neon-cyan font-mono text-xs">andika@sysops:~$</span>
-                <input 
-                  type="text" 
-                  id="terminalInput" 
-                  autocomplete="off" 
-                  class="bg-transparent font-mono text-xs text-white placeholder-slate-600 focus:outline-none flex-1" 
-                  placeholder="type command here..." 
+                <input
+                  type="text"
+                  id="terminalInput"
+                  autocomplete="off"
+                  class="bg-transparent font-mono text-xs text-white placeholder-slate-600 focus:outline-none flex-1"
+                  placeholder="type command here..."
                 />
                 <button type="submit" class="text-neon-cyan hover:text-white font-mono text-xs">
                   <i class="bi bi-arrow-return-left"></i>
                 </button>
               </form>
-
             </div>
           </div>
-
         </div>
-
       </div>
     </section>
 
     <!-- BENTO GRID "ABOUT ME & METRICS HUB" -->
     <section id="about" class="py-20 relative">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
         <!-- Section Header -->
         <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
           <span class="text-xs font-mono font-bold tracking-widest text-neon-cyan uppercase">&lt;01_OVERVIEW /&gt;</span>
@@ -356,41 +372,45 @@
 
         <!-- Bento Grid System -->
         <div class="grid grid-cols-1 md:grid-cols-12 gap-6">
-          
           <!-- Bento Card 1: Comprehensive Bio (Col 7) -->
           <div class="md:col-span-7 glass-bento p-6 sm:p-8 rounded-3xl relative overflow-hidden flex flex-col justify-between">
             <div class="space-y-4">
               <div class="flex items-center justify-between">
-                <span class="text-xs font-mono text-neon-cyan flex items-center gap-2">
-                  <i class="bi bi-person-badge-fill"></i> PROFILE SUMMARY
-                </span>
+                <span class="text-xs font-mono text-neon-cyan flex items-center gap-2"> <i class="bi bi-person-badge-fill"></i> PROFILE SUMMARY </span>
                 <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-cyber-800 text-slate-400">IT & ENGINEERING</span>
               </div>
 
-              <h3 class="text-xl sm:text-2xl font-display font-bold text-white">
-                Reliable Technology Specialist & Operational System Specialist
-              </h3>
+              <h3 class="text-xl sm:text-2xl font-display font-bold text-white">Reliable Technology Specialist & Operational System Specialist</h3>
 
               <p class="text-xs sm:text-sm text-slate-300 leading-relaxed text-justify">
-                I hold a degree in <strong class="text-neon-amber">Informatics Engineering</strong> with specialized experience in Helpdesk support, system diagnostics, API monitoring, data collection, and software troubleshooting. 
+                I hold a degree in <strong class="text-neon-amber">Informatics Engineering</strong> with specialized experience in Helpdesk support, system diagnostics, API
+                monitoring, data collection, and software troubleshooting.
               </p>
               <p class="text-xs sm:text-sm text-slate-300 leading-relaxed text-justify">
-                Over the past 5+ years, I have balanced hardware repair with web development and organizational leadership — managing multi-divisional student programs as Vice Leader of LKM IKMI STT Bandung.
+                Over the past 5+ years, I have balanced hardware repair with web development and organizational leadership — managing multi-divisional student programs as Vice
+                Leader of LKM IKMI STT Bandung.
               </p>
             </div>
 
             <!-- Core Technical Competency Tags -->
             <div class="pt-6 border-t border-cyber-border/60 flex flex-wrap gap-2 mt-4">
-              <span class="px-3 py-1 rounded-xl bg-cyber-800 text-slate-300 text-xs font-mono border border-cyber-border"><i class="bi bi-shield-check text-neon-emerald mr-1.5"></i>SLA Adherence</span>
-              <span class="px-3 py-1 rounded-xl bg-cyber-800 text-slate-300 text-xs font-mono border border-cyber-border"><i class="bi bi-cpu text-neon-amber mr-1.5"></i>Hardware Ops</span>
-              <span class="px-3 py-1 rounded-xl bg-cyber-800 text-slate-300 text-xs font-mono border border-cyber-border"><i class="bi bi-search text-neon-cyan mr-1.5"></i>Log Diagnostics</span>
-              <span class="px-3 py-1 rounded-xl bg-cyber-800 text-slate-300 text-xs font-mono border border-cyber-border"><i class="bi bi-database text-neon-indigo mr-1.5"></i>SQL & Query</span>
+              <span class="px-3 py-1 rounded-xl bg-cyber-800 text-slate-300 text-xs font-mono border border-cyber-border"
+                ><i class="bi bi-shield-check text-neon-emerald mr-1.5"></i>SLA Adherence</span
+              >
+              <span class="px-3 py-1 rounded-xl bg-cyber-800 text-slate-300 text-xs font-mono border border-cyber-border"
+                ><i class="bi bi-cpu text-neon-amber mr-1.5"></i>Hardware Ops</span
+              >
+              <span class="px-3 py-1 rounded-xl bg-cyber-800 text-slate-300 text-xs font-mono border border-cyber-border"
+                ><i class="bi bi-search text-neon-cyan mr-1.5"></i>Log Diagnostics</span
+              >
+              <span class="px-3 py-1 rounded-xl bg-cyber-800 text-slate-300 text-xs font-mono border border-cyber-border"
+                ><i class="bi bi-database text-neon-indigo mr-1.5"></i>SQL & Query</span
+              >
             </div>
           </div>
 
           <!-- Bento Card 2: 4-Metric Grid (Col 5) -->
           <div class="md:col-span-5 grid grid-cols-2 gap-4">
-            
             <!-- Metric 1 -->
             <div class="glass-bento p-5 rounded-3xl text-center flex flex-col items-center justify-center group hover:border-neon-amber/50">
               <div class="w-10 h-10 rounded-xl bg-neon-amber/10 text-neon-amber flex items-center justify-center text-xl mb-2 group-hover:scale-110 transition-transform">
@@ -430,14 +450,11 @@
               <p class="text-xs font-semibold text-slate-300 mt-1">LKM IKMI</p>
               <p class="text-[10px] text-slate-400 font-mono mt-0.5">STT Bandung Alum</p>
             </div>
-
           </div>
 
           <!-- Bento Card 3: Core Philosophy & Soft Skills (Col 5) -->
           <div class="md:col-span-5 glass-bento p-6 rounded-3xl space-y-4">
-            <span class="text-xs font-mono text-neon-amber flex items-center gap-2">
-              <i class="bi bi-lightbulb-fill"></i> CORE PHILOSOPHY & LEADER SKILLS
-            </span>
+            <span class="text-xs font-mono text-neon-amber flex items-center gap-2"> <i class="bi bi-lightbulb-fill"></i> CORE PHILOSOPHY & LEADER SKILLS </span>
             <div class="flex flex-wrap gap-1.5">
               <span class="px-2.5 py-1 rounded-lg bg-cyber-800 text-xs text-slate-200 border border-cyber-border">Leadership</span>
               <span class="px-2.5 py-1 rounded-lg bg-cyber-800 text-xs text-slate-200 border border-cyber-border">Public Speaking</span>
@@ -454,12 +471,8 @@
           <!-- Bento Card 4: Operational Status & System Dashboard (Col 7) -->
           <div class="md:col-span-7 glass-bento p-6 rounded-3xl space-y-4">
             <div class="flex items-center justify-between">
-              <span class="text-xs font-mono text-neon-emerald flex items-center gap-2">
-                <i class="bi bi-speedometer2"></i> LIVE OPERATIONAL CAPABILITIES
-              </span>
-              <span class="text-[10px] font-mono text-neon-emerald px-2 py-0.5 rounded bg-neon-emerald/10 border border-neon-emerald/30">
-                ACTIVE_CAPACITY
-              </span>
+              <span class="text-xs font-mono text-neon-emerald flex items-center gap-2"> <i class="bi bi-speedometer2"></i> LIVE OPERATIONAL CAPABILITIES </span>
+              <span class="text-[10px] font-mono text-neon-emerald px-2 py-0.5 rounded bg-neon-emerald/10 border border-neon-emerald/30"> ACTIVE_CAPACITY </span>
             </div>
 
             <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs font-mono">
@@ -481,16 +494,13 @@
               </div>
             </div>
           </div>
-
         </div>
-
       </div>
     </section>
 
     <!-- CATEGORIZED TECH MATRIX & SKILLS RADAR V2 -->
     <section id="skills" class="py-20 relative">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
         <!-- Header -->
         <div class="text-center max-w-3xl mx-auto mb-12 space-y-3">
           <span class="text-xs font-mono font-bold tracking-widest text-neon-amber uppercase">&lt;02_SKILLS_MATRIX /&gt;</span>
@@ -500,23 +510,34 @@
 
         <!-- Filter Buttons -->
         <div class="flex flex-wrap items-center justify-center gap-2 mb-10">
-          <button onclick="filterSkills('all')" class="skill-tab-btn active px-4 py-2 rounded-xl text-xs font-mono font-semibold transition-all bg-neon-cyan text-cyber-950 shadow-md">
+          <button
+            onclick="filterSkills('all')"
+            class="skill-tab-btn active px-4 py-2 rounded-xl text-xs font-mono font-semibold transition-all bg-neon-cyan text-cyber-950 shadow-md"
+          >
             [All Skills]
           </button>
-          <button onclick="filterSkills('ops')" class="skill-tab-btn px-4 py-2 rounded-xl text-xs font-mono font-semibold text-slate-300 glass-bento hover:text-white transition-all">
+          <button
+            onclick="filterSkills('ops')"
+            class="skill-tab-btn px-4 py-2 rounded-xl text-xs font-mono font-semibold text-slate-300 glass-bento hover:text-white transition-all"
+          >
             [Support & IT Ops]
           </button>
-          <button onclick="filterSkills('dev')" class="skill-tab-btn px-4 py-2 rounded-xl text-xs font-mono font-semibold text-slate-300 glass-bento hover:text-white transition-all">
+          <button
+            onclick="filterSkills('dev')"
+            class="skill-tab-btn px-4 py-2 rounded-xl text-xs font-mono font-semibold text-slate-300 glass-bento hover:text-white transition-all"
+          >
             [Web & Software]
           </button>
-          <button onclick="filterSkills('hw')" class="skill-tab-btn px-4 py-2 rounded-xl text-xs font-mono font-semibold text-slate-300 glass-bento hover:text-white transition-all">
+          <button
+            onclick="filterSkills('hw')"
+            class="skill-tab-btn px-4 py-2 rounded-xl text-xs font-mono font-semibold text-slate-300 glass-bento hover:text-white transition-all"
+          >
             [Hardware & Network]
           </button>
         </div>
 
         <!-- Skills Cards Grid -->
         <div id="skillsContainer" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-          
           <!-- Skill 1 -->
           <div class="skill-card glass-bento p-5 rounded-2xl space-y-3" data-cat="ops">
             <div class="flex justify-between items-center">
@@ -668,16 +689,13 @@
               <div class="h-full bg-neon-cyan rounded-full" style="width: 85%"></div>
             </div>
           </div>
-
         </div>
-
       </div>
     </section>
 
     <!-- INTERACTIVE PROJECTS SHOWCASE V2 -->
     <section id="projects" class="py-20 relative">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
         <!-- Header -->
         <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
           <span class="text-xs font-mono font-bold tracking-widest text-neon-cyan uppercase">&lt;03_PROJECTS /&gt;</span>
@@ -688,28 +706,26 @@
 
         <!-- Project Cards Grid -->
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
-          
           <!-- Project Card 1: Procurement Web App -->
           <div class="glass-bento rounded-3xl overflow-hidden group border-cyber-border hover:border-neon-amber/50 transition-all duration-500 flex flex-col justify-between">
             <div>
               <div class="relative overflow-hidden aspect-video bg-cyber-950">
-                <img 
-                  src="assets/img/p1.jpg" 
-                  alt="Procurement Web App" 
+                <img
+                  src="assets/img/p1.jpg"
+                  alt="Procurement Web App"
                   class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 opacity-90"
-                  onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80';"
+                  onerror="
+                    this.onerror = null;
+                    this.src = 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80';
+                  "
                 />
                 <div class="absolute inset-0 bg-gradient-to-t from-cyber-950 via-cyber-950/20 to-transparent"></div>
-                
+
                 <div class="absolute top-4 left-4">
-                  <span class="px-3 py-1 rounded-full text-[10px] font-mono font-bold bg-neon-amber text-cyber-950 shadow-lg">
-                    FEATURED APP
-                  </span>
+                  <span class="px-3 py-1 rounded-full text-[10px] font-mono font-bold bg-neon-amber text-cyber-950 shadow-lg"> FEATURED APP </span>
                 </div>
                 <div class="absolute top-4 right-4">
-                  <span class="px-3 py-1 rounded-full text-[10px] font-mono font-bold bg-cyber-900/90 text-white border border-cyber-border">
-                    2025
-                  </span>
+                  <span class="px-3 py-1 rounded-full text-[10px] font-mono font-bold bg-cyber-900/90 text-white border border-cyber-border"> 2025 </span>
                 </div>
               </div>
 
@@ -719,9 +735,7 @@
                   <span class="text-[10px] font-mono text-slate-400">Multi-Role Approval</span>
                 </div>
 
-                <h3 class="text-xl font-display font-bold text-white group-hover:text-neon-amber transition-colors">
-                  Procurement Management System
-                </h3>
+                <h3 class="text-xl font-display font-bold text-white group-hover:text-neon-amber transition-colors">Procurement Management System</h3>
 
                 <p class="text-xs text-slate-300 leading-relaxed">
                   Enterprise procurement platform supporting multi-level bid approvals, real-time analytics dashboard, purchase order workflows, and automated status logging.
@@ -736,15 +750,15 @@
             </div>
 
             <div class="p-6 pt-0 flex gap-3">
-              <button 
-                onclick="openProjectModal('procurement')" 
+              <button
+                onclick="openProjectModal('procurement')"
                 class="flex-1 py-2.5 rounded-xl text-xs font-mono font-semibold text-slate-200 glass-bento hover:bg-cyber-800 transition-colors"
               >
                 <i class="bi bi-eye-fill mr-1 text-neon-cyan"></i> View Details
               </button>
-              <a 
-                href="http://portoproject2.wuaze.com/" 
-                target="_blank" 
+              <a
+                href="http://portoproject2.wuaze.com/"
+                target="_blank"
                 class="flex-1 py-2.5 rounded-xl text-xs font-mono font-bold text-cyber-950 bg-neon-amber hover:bg-amber-400 transition-colors text-center"
               >
                 <i class="bi bi-box-arrow-up-right mr-1"></i> Live Demo
@@ -756,23 +770,22 @@
           <div class="glass-bento rounded-3xl overflow-hidden group border-cyber-border hover:border-neon-cyan/50 transition-all duration-500 flex flex-col justify-between">
             <div>
               <div class="relative overflow-hidden aspect-video bg-cyber-950">
-                <img 
-                  src="assets/img/p2.jpg" 
-                  alt="Company Profile Website" 
+                <img
+                  src="assets/img/p2.jpg"
+                  alt="Company Profile Website"
                   class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 opacity-90"
-                  onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80';"
+                  onerror="
+                    this.onerror = null;
+                    this.src = 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80';
+                  "
                 />
                 <div class="absolute inset-0 bg-gradient-to-t from-cyber-950 via-cyber-950/20 to-transparent"></div>
-                
+
                 <div class="absolute top-4 left-4">
-                  <span class="px-3 py-1 rounded-full text-[10px] font-mono font-bold bg-neon-cyan text-cyber-950 shadow-lg">
-                    CORPORATE SITE
-                  </span>
+                  <span class="px-3 py-1 rounded-full text-[10px] font-mono font-bold bg-neon-cyan text-cyber-950 shadow-lg"> CORPORATE SITE </span>
                 </div>
                 <div class="absolute top-4 right-4">
-                  <span class="px-3 py-1 rounded-full text-[10px] font-mono font-bold bg-cyber-900/90 text-white border border-cyber-border">
-                    2024
-                  </span>
+                  <span class="px-3 py-1 rounded-full text-[10px] font-mono font-bold bg-cyber-900/90 text-white border border-cyber-border"> 2024 </span>
                 </div>
               </div>
 
@@ -782,9 +795,7 @@
                   <span class="text-[10px] font-mono text-slate-400">SEO Optimized</span>
                 </div>
 
-                <h3 class="text-xl font-display font-bold text-white group-hover:text-neon-cyan transition-colors">
-                  Multimedia Corporate Web Site
-                </h3>
+                <h3 class="text-xl font-display font-bold text-white group-hover:text-neon-cyan transition-colors">Multimedia Corporate Web Site</h3>
 
                 <p class="text-xs text-slate-300 leading-relaxed">
                   Responsive corporate web presence integrated with lightweight CMS management, high-performance SEO structuring, and dynamic multimedia gallery assets.
@@ -799,31 +810,28 @@
             </div>
 
             <div class="p-6 pt-0 flex gap-3">
-              <button 
-                onclick="openProjectModal('megapixel')" 
+              <button
+                onclick="openProjectModal('megapixel')"
                 class="flex-1 py-2.5 rounded-xl text-xs font-mono font-semibold text-slate-200 glass-bento hover:bg-cyber-800 transition-colors"
               >
                 <i class="bi bi-eye-fill mr-1 text-neon-cyan"></i> View Details
               </button>
-              <a 
-                href="http://portoproject1.wuaze.com/" 
-                target="_blank" 
+              <a
+                href="http://portoproject1.wuaze.com/"
+                target="_blank"
                 class="flex-1 py-2.5 rounded-xl text-xs font-mono font-bold text-cyber-950 bg-neon-cyan hover:bg-cyan-300 transition-colors text-center"
               >
                 <i class="bi bi-globe mr-1"></i> Visit Site
               </a>
             </div>
           </div>
-
         </div>
-
       </div>
     </section>
 
     <!-- INTERACTIVE CAREER EXPERIENCE PATHWAY V2 -->
     <section id="experience" class="py-20 relative">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
         <!-- Header -->
         <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
           <span class="text-xs font-mono font-bold tracking-widest text-neon-indigo uppercase">&lt;04_CAREER_TIMELINE /&gt;</span>
@@ -836,10 +844,11 @@
           <div class="absolute left-4 sm:left-1/2 top-0 bottom-0 w-0.5 bg-gradient-to-b from-neon-cyan via-neon-amber to-cyber-border -translate-x-1/2"></div>
 
           <div class="space-y-8">
-            
             <!-- Timeline Item 1 -->
             <div class="relative flex flex-col sm:flex-row items-start group">
-              <div class="absolute left-4 sm:left-1/2 w-9 h-9 bg-neon-amber text-cyber-950 rounded-xl flex items-center justify-center -translate-x-1/2 z-10 shadow-lg shadow-neon-amber/30 text-base font-bold">
+              <div
+                class="absolute left-4 sm:left-1/2 w-9 h-9 bg-neon-amber text-cyber-950 rounded-xl flex items-center justify-center -translate-x-1/2 z-10 shadow-lg shadow-neon-amber/30 text-base font-bold"
+              >
                 <i class="bi bi-headset"></i>
               </div>
 
@@ -857,7 +866,9 @@
 
             <!-- Timeline Item 2 -->
             <div class="relative flex flex-col sm:flex-row items-start group">
-              <div class="absolute left-4 sm:left-1/2 w-9 h-9 bg-neon-cyan text-cyber-950 rounded-xl flex items-center justify-center -translate-x-1/2 z-10 shadow-lg shadow-neon-cyan/30 text-base font-bold">
+              <div
+                class="absolute left-4 sm:left-1/2 w-9 h-9 bg-neon-cyan text-cyber-950 rounded-xl flex items-center justify-center -translate-x-1/2 z-10 shadow-lg shadow-neon-cyan/30 text-base font-bold"
+              >
                 <i class="bi bi-diagram-3-fill"></i>
               </div>
 
@@ -875,7 +886,9 @@
 
             <!-- Timeline Item 3 -->
             <div class="relative flex flex-col sm:flex-row items-start group">
-              <div class="absolute left-4 sm:left-1/2 w-9 h-9 bg-neon-indigo text-white rounded-xl flex items-center justify-center -translate-x-1/2 z-10 shadow-lg shadow-neon-indigo/30 text-base font-bold">
+              <div
+                class="absolute left-4 sm:left-1/2 w-9 h-9 bg-neon-indigo text-white rounded-xl flex items-center justify-center -translate-x-1/2 z-10 shadow-lg shadow-neon-indigo/30 text-base font-bold"
+              >
                 <i class="bi bi-graph-up-arrow"></i>
               </div>
 
@@ -893,7 +906,9 @@
 
             <!-- Timeline Item 4 -->
             <div class="relative flex flex-col sm:flex-row items-start group">
-              <div class="absolute left-4 sm:left-1/2 w-9 h-9 bg-neon-emerald text-cyber-950 rounded-xl flex items-center justify-center -translate-x-1/2 z-10 shadow-lg text-base font-bold">
+              <div
+                class="absolute left-4 sm:left-1/2 w-9 h-9 bg-neon-emerald text-cyber-950 rounded-xl flex items-center justify-center -translate-x-1/2 z-10 shadow-lg text-base font-bold"
+              >
                 <i class="bi bi-bug-fill"></i>
               </div>
 
@@ -911,7 +926,9 @@
 
             <!-- Timeline Item 5 -->
             <div class="relative flex flex-col sm:flex-row items-start group">
-              <div class="absolute left-4 sm:left-1/2 w-9 h-9 bg-cyber-800 text-slate-300 rounded-xl flex items-center justify-center -translate-x-1/2 z-10 text-base font-bold border border-cyber-border">
+              <div
+                class="absolute left-4 sm:left-1/2 w-9 h-9 bg-cyber-800 text-slate-300 rounded-xl flex items-center justify-center -translate-x-1/2 z-10 text-base font-bold border border-cyber-border"
+              >
                 <i class="bi bi-box-seam-fill"></i>
               </div>
 
@@ -926,17 +943,14 @@
                 </div>
               </div>
             </div>
-
           </div>
         </div>
-
       </div>
     </section>
 
     <!-- EDUCATION & ORGANIZATIONAL LEADERSHIP V2 -->
     <section id="education" class="py-20 relative">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
         <!-- Header -->
         <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
           <span class="text-xs font-mono font-bold tracking-widest text-neon-emerald uppercase">&lt;05_EDUCATION_LEADERSHIP /&gt;</span>
@@ -945,12 +959,9 @@
         </div>
 
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
-          
           <!-- Education Column -->
           <div class="space-y-6">
-            <h3 class="text-xl font-display font-bold text-white flex items-center gap-2">
-              <i class="bi bi-mortarboard-fill text-neon-cyan"></i> Academic Qualifications
-            </h3>
+            <h3 class="text-xl font-display font-bold text-white flex items-center gap-2"><i class="bi bi-mortarboard-fill text-neon-cyan"></i> Academic Qualifications</h3>
 
             <!-- Bachelor -->
             <div class="glass-bento p-6 rounded-3xl space-y-3 relative overflow-hidden border-cyber-border hover:border-neon-cyan/50 transition-all">
@@ -959,13 +970,12 @@
                   <h4 class="text-base font-bold text-white">Bachelor of Informatics Engineering</h4>
                   <p class="text-xs text-slate-400 font-mono">Sekolah Tinggi Teknologi Bandung</p>
                 </div>
-                <span class="px-2.5 py-1 rounded-full text-[11px] font-mono font-bold bg-neon-cyan/20 text-neon-cyan border border-neon-cyan/30">
-                  IPK 3.59
-                </span>
+                <span class="px-2.5 py-1 rounded-full text-[11px] font-mono font-bold bg-neon-cyan/20 text-neon-cyan border border-neon-cyan/30"> IPK 3.59 </span>
               </div>
               <p class="text-xs font-mono text-neon-amber">2018 – 2023</p>
               <p class="text-xs text-slate-300 leading-relaxed">
-                Focused on web engineering, computer networks, and database design. Initiator of national seminar theme <em>“Elevate Indonesia’s IT Potential for the Digital Era.”</em>
+                Focused on web engineering, computer networks, and database design. Initiator of national seminar theme
+                <em>“Elevate Indonesia’s IT Potential for the Digital Era.”</em>
               </p>
             </div>
 
@@ -982,9 +992,7 @@
 
           <!-- Organization Column -->
           <div class="space-y-6">
-            <h3 class="text-xl font-display font-bold text-white flex items-center gap-2">
-              <i class="bi bi-people-fill text-neon-amber"></i> Organizational Leadership
-            </h3>
+            <h3 class="text-xl font-display font-bold text-white flex items-center gap-2"><i class="bi bi-people-fill text-neon-amber"></i> Organizational Leadership</h3>
 
             <!-- Vice Leader -->
             <div class="glass-bento p-6 rounded-3xl space-y-3 relative overflow-hidden border-cyber-border hover:border-neon-amber/50 transition-all">
@@ -1009,16 +1017,13 @@
               </p>
             </div>
           </div>
-
         </div>
-
       </div>
     </section>
 
     <!-- CONTACT CENTER & QUICK CONNECT -->
     <section id="contact" class="py-20 relative">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
         <!-- Header -->
         <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
           <span class="text-xs font-mono font-bold tracking-widest text-neon-cyan uppercase">&lt;06_CONTACT_NODE /&gt;</span>
@@ -1028,17 +1033,12 @@
         </div>
 
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-          
           <!-- Contact Quick Info Cards (Col 5) -->
           <div class="lg:col-span-5 space-y-4">
-            
             <div class="glass-bento p-6 rounded-3xl space-y-4">
-              <h3 class="text-lg font-bold text-white flex items-center gap-2">
-                <i class="bi bi-broadcast text-neon-cyan"></i> Direct Communication
-              </h3>
+              <h3 class="text-lg font-bold text-white flex items-center gap-2"><i class="bi bi-broadcast text-neon-cyan"></i> Direct Communication</h3>
 
               <div class="space-y-3 text-xs">
-                
                 <!-- Email Copy Action -->
                 <div class="p-3.5 rounded-2xl bg-cyber-950 border border-cyber-border flex items-center justify-between">
                   <div class="flex items-center gap-3">
@@ -1048,7 +1048,10 @@
                       <p class="font-bold text-white">andikarama212@gmail.com</p>
                     </div>
                   </div>
-                  <button onclick="copyText('andikarama212@gmail.com', 'Email address copied!')" class="px-2.5 py-1.5 rounded-lg bg-cyber-800 text-neon-cyan hover:bg-neon-cyan hover:text-cyber-950 transition-colors font-mono text-[11px]">
+                  <button
+                    onclick="copyText('andikarama212@gmail.com', 'Email address copied!')"
+                    class="px-2.5 py-1.5 rounded-lg bg-cyber-800 text-neon-cyan hover:bg-neon-cyan hover:text-cyber-950 transition-colors font-mono text-[11px]"
+                  >
                     <i class="bi bi-copy"></i> Copy
                   </button>
                 </div>
@@ -1062,7 +1065,10 @@
                       <p class="font-bold text-white">0838-4153-3840</p>
                     </div>
                   </div>
-                  <button onclick="copyText('083841533840', 'Phone number copied!')" class="px-2.5 py-1.5 rounded-lg bg-cyber-800 text-neon-cyan hover:bg-neon-cyan hover:text-cyber-950 transition-colors font-mono text-[11px]">
+                  <button
+                    onclick="copyText('083841533840', 'Phone number copied!')"
+                    class="px-2.5 py-1.5 rounded-lg bg-cyber-800 text-neon-cyan hover:bg-neon-cyan hover:text-cyber-950 transition-colors font-mono text-[11px]"
+                  >
                     <i class="bi bi-copy"></i> Copy
                   </button>
                 </div>
@@ -1075,54 +1081,77 @@
                     <p class="font-bold text-white">Bandung, Jawa Barat, Indonesia</p>
                   </div>
                 </div>
-
               </div>
 
               <!-- Social Links -->
               <div class="pt-2 flex gap-3">
-                <a href="https://www.linkedin.com/in/andikaramaputra" target="_blank" class="flex-1 py-3 rounded-xl text-xs font-mono font-bold text-center text-white glass-bento border-neon-amber/30 hover:border-neon-amber">
+                <a
+                  href="https://www.linkedin.com/in/andikaramaputra"
+                  target="_blank"
+                  class="flex-1 py-3 rounded-xl text-xs font-mono font-bold text-center text-white glass-bento border-neon-amber/30 hover:border-neon-amber"
+                >
                   <i class="bi bi-linkedin text-neon-amber mr-1"></i> LinkedIn
                 </a>
-                <a href="https://github.com/andikaramaputra" target="_blank" class="flex-1 py-3 rounded-xl text-xs font-mono font-bold text-center text-white glass-bento border-neon-cyan/30 hover:border-neon-cyan">
+                <a
+                  href="https://github.com/andikaramaputra"
+                  target="_blank"
+                  class="flex-1 py-3 rounded-xl text-xs font-mono font-bold text-center text-white glass-bento border-neon-cyan/30 hover:border-neon-cyan"
+                >
                   <i class="bi bi-github text-neon-cyan mr-1"></i> GitHub
                 </a>
               </div>
-
             </div>
-
           </div>
 
           <!-- Glassmorphism Form (Col 7) -->
           <div class="lg:col-span-7 glass-bento p-6 sm:p-8 rounded-3xl border-cyber-border">
             <form id="v2ContactForm" class="space-y-4">
-              <h3 class="text-lg font-bold text-white flex items-center gap-2 mb-4">
-                <i class="bi bi-send-check-fill text-neon-amber"></i> Dispatch Encrypted Message
-              </h3>
+              <h3 class="text-lg font-bold text-white flex items-center gap-2 mb-4"><i class="bi bi-send-check-fill text-neon-amber"></i> Dispatch Encrypted Message</h3>
 
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
                   <label class="block text-xs font-mono text-slate-300 mb-1">NAME *</label>
-                  <input type="text" id="formName" required class="w-full px-4 py-3 rounded-xl bg-cyber-950 border border-cyber-border text-xs text-white placeholder-slate-600 focus:outline-none focus:border-neon-cyan transition-colors" placeholder="Enter your full name" />
+                  <input
+                    type="text"
+                    id="formName"
+                    required
+                    class="w-full px-4 py-3 rounded-xl bg-cyber-950 border border-cyber-border text-xs text-white placeholder-slate-600 focus:outline-none focus:border-neon-cyan transition-colors"
+                    placeholder="Enter your full name"
+                  />
                 </div>
                 <div>
                   <label class="block text-xs font-mono text-slate-300 mb-1">EMAIL ADDRESS *</label>
-                  <input type="email" id="formEmail" required class="w-full px-4 py-3 rounded-xl bg-cyber-950 border border-cyber-border text-xs text-white placeholder-slate-600 focus:outline-none focus:border-neon-cyan transition-colors" placeholder="Enter your email" />
+                  <input
+                    type="email"
+                    id="formEmail"
+                    required
+                    class="w-full px-4 py-3 rounded-xl bg-cyber-950 border border-cyber-border text-xs text-white placeholder-slate-600 focus:outline-none focus:border-neon-cyan transition-colors"
+                    placeholder="Enter your email"
+                  />
                 </div>
               </div>
 
               <div>
                 <label class="block text-xs font-mono text-slate-300 mb-1">MESSAGE *</label>
-                <textarea id="formMsg" rows="4" required class="w-full px-4 py-3 rounded-xl bg-cyber-950 border border-cyber-border text-xs text-white placeholder-slate-600 focus:outline-none focus:border-neon-cyan transition-colors resize-none" placeholder="Write your proposal or message here..."></textarea>
+                <textarea
+                  id="formMsg"
+                  rows="4"
+                  required
+                  class="w-full px-4 py-3 rounded-xl bg-cyber-950 border border-cyber-border text-xs text-white placeholder-slate-600 focus:outline-none focus:border-neon-cyan transition-colors resize-none"
+                  placeholder="Write your proposal or message here..."
+                ></textarea>
               </div>
 
-              <button type="submit" id="formSubmitBtn" class="w-full py-3.5 rounded-xl font-mono text-xs font-bold text-cyber-950 bg-neon-amber hover:bg-amber-400 transition-all shadow-lg shadow-neon-amber/20 flex items-center justify-center gap-2">
+              <button
+                type="submit"
+                id="formSubmitBtn"
+                class="w-full py-3.5 rounded-xl font-mono text-xs font-bold text-cyber-950 bg-neon-amber hover:bg-amber-400 transition-all shadow-lg shadow-neon-amber/20 flex items-center justify-center gap-2"
+              >
                 <i class="bi bi-send-fill"></i> TRANSMIT MESSAGE
               </button>
             </form>
           </div>
-
         </div>
-
       </div>
     </section>
 
@@ -1135,20 +1164,28 @@
     </footer>
 
     <!-- BACK TO TOP BUTTON -->
-    <button id="backToTop" class="fixed bottom-6 right-6 w-11 h-11 rounded-xl bg-neon-cyan text-cyber-950 flex items-center justify-center text-lg font-bold shadow-xl shadow-neon-cyan/20 opacity-0 pointer-events-none transition-all duration-300 z-40 hover:scale-110">
+    <button
+      id="backToTop"
+      class="fixed bottom-6 right-6 w-11 h-11 rounded-xl bg-neon-cyan text-cyber-950 flex items-center justify-center text-lg font-bold shadow-xl shadow-neon-cyan/20 opacity-0 pointer-events-none transition-all duration-300 z-40 hover:scale-110"
+    >
       <i class="bi bi-arrow-up"></i>
     </button>
 
     <!-- TOAST NOTIFICATION ENGINE -->
-    <div id="toast" class="fixed top-24 left-1/2 -translate-x-1/2 z-50 max-w-md w-11/12 p-4 rounded-2xl glass-bento text-xs font-mono text-white border border-neon-cyan flex items-center gap-3 shadow-2xl opacity-0 pointer-events-none transition-all duration-300">
+    <div
+      id="toast"
+      class="fixed top-24 left-1/2 -translate-x-1/2 z-50 max-w-md w-11/12 p-4 rounded-2xl glass-bento text-xs font-mono text-white border border-neon-cyan flex items-center gap-3 shadow-2xl opacity-0 pointer-events-none transition-all duration-300"
+    >
       <i id="toastIcon" class="bi text-xl text-neon-cyan"></i>
       <span id="toastMessage">Notification message</span>
     </div>
 
     <!-- PROJECT POPUP MODAL -->
-    <div id="projectModal" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-cyber-950/80 backdrop-blur-md opacity-0 pointer-events-none transition-all duration-300">
+    <div
+      id="projectModal"
+      class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-cyber-950/80 backdrop-blur-md opacity-0 pointer-events-none transition-all duration-300"
+    >
       <div class="glass-bento max-w-2xl w-full rounded-3xl overflow-hidden p-6 space-y-4 border-cyber-border shadow-2xl scale-95 transition-transform duration-300" id="modalBox">
-        
         <div class="flex justify-between items-start">
           <div>
             <span id="modalCompany" class="text-xs font-mono text-neon-cyan">Company Name</span>
@@ -1172,49 +1209,49 @@
         </div>
 
         <div class="pt-4 flex justify-end gap-3 border-t border-cyber-border">
-          <a id="modalLiveBtn" href="#" target="_blank" class="px-5 py-2.5 rounded-xl text-xs font-mono font-bold text-cyber-950 bg-neon-amber hover:bg-amber-400 transition-colors">
+          <a
+            id="modalLiveBtn"
+            href="#"
+            target="_blank"
+            class="px-5 py-2.5 rounded-xl text-xs font-mono font-bold text-cyber-950 bg-neon-amber hover:bg-amber-400 transition-colors"
+          >
             Launch Live Demo
           </a>
-          <button onclick="closeProjectModal()" class="px-5 py-2.5 rounded-xl text-xs font-mono text-slate-300 hover:bg-cyber-800 transition-colors">
-            Close Window
-          </button>
+          <button onclick="closeProjectModal()" class="px-5 py-2.5 rounded-xl text-xs font-mono text-slate-300 hover:bg-cyber-800 transition-colors">Close Window</button>
         </div>
-
       </div>
     </div>
 
     <!-- JAVASCRIPT ENGINE V2 -->
     <script>
       // Year Auto Update
-      document.getElementById('currentYear').textContent = new Date().getFullYear();
+      document.getElementById("currentYear").textContent = new Date().getFullYear();
 
       // Mobile Menu Toggle
-      const mobileBtn = document.getElementById('mobileMenuBtn');
-      const mobileDropdown = document.getElementById('mobileDropdown');
-      const menuIcon = document.getElementById('menuToggleIcon');
+      const mobileBtn = document.getElementById("mobileMenuBtn");
+      const mobileDropdown = document.getElementById("mobileDropdown");
+      const menuIcon = document.getElementById("menuToggleIcon");
 
-      mobileBtn.addEventListener('click', () => {
-        mobileDropdown.classList.toggle('hidden');
-        menuIcon.classList.toggle('bi-filter-right');
-        menuIcon.classList.toggle('bi-x-lg');
+      mobileBtn.addEventListener("click", () => {
+        mobileDropdown.classList.toggle("hidden");
+        menuIcon.classList.toggle("bi-filter-right");
+        menuIcon.classList.toggle("bi-x-lg");
       });
 
-      document.querySelectorAll('.mobile-link').forEach(link => {
-        link.addEventListener('click', () => {
-          mobileDropdown.classList.add('hidden');
-          menuIcon.classList.add('bi-filter-right');
-          menuIcon.classList.remove('bi-x-lg');
+      document.querySelectorAll(".mobile-link").forEach((link) => {
+        link.addEventListener("click", () => {
+          mobileDropdown.classList.add("hidden");
+          menuIcon.classList.add("bi-filter-right");
+          menuIcon.classList.remove("bi-x-lg");
         });
       });
 
       // Typewriter Effect
-      const heroTyping = document.getElementById('heroTyping');
-      const rolePhrases = [
-        "IT Support Specialist",
-        "System Operations Specialist",
-        "Software & Computer Engineer"
-      ];
-      let pIdx = 0, cIdx = 0, isDeleting = false;
+      const heroTyping = document.getElementById("heroTyping");
+      const rolePhrases = ["IT Support Specialist", "System Operations Specialist", "Software & Computer Engineer"];
+      let pIdx = 0,
+        cIdx = 0,
+        isDeleting = false;
 
       function typeWriterEngine() {
         const currentText = rolePhrases[pIdx];
@@ -1242,8 +1279,8 @@
       typeWriterEngine();
 
       // INTERACTIVE TERMINAL ENGINE
-      const terminalHistory = document.getElementById('terminalHistory');
-      const terminalInput = document.getElementById('terminalInput');
+      const terminalHistory = document.getElementById("terminalHistory");
+      const terminalInput = document.getElementById("terminalInput");
 
       const terminalCommands = {
         help: `
@@ -1276,22 +1313,22 @@
         contact: `
           <p class="text-slate-200">Email: <span class="text-neon-cyan">andikarama212@gmail.com</span></p>
           <p class="text-slate-200">Phone: <span class="text-neon-amber">0838-4153-3840</span></p>
-        `
+        `,
       };
 
       function runCommand(cmd) {
         const cleanCmd = cmd.trim().toLowerCase();
-        if (cleanCmd === 'clear') {
-          terminalHistory.innerHTML = '';
+        if (cleanCmd === "clear") {
+          terminalHistory.innerHTML = "";
           return;
         }
 
-        const promptLine = document.createElement('div');
+        const promptLine = document.createElement("div");
         promptLine.className = "mt-2";
         promptLine.innerHTML = `<span class="text-neon-cyan">andika@sysops:~$</span> <span class="text-white">${cleanCmd}</span>`;
         terminalHistory.appendChild(promptLine);
 
-        const responseLine = document.createElement('div');
+        const responseLine = document.createElement("div");
         responseLine.className = "pl-2 text-slate-300 text-[11px] leading-relaxed";
 
         if (terminalCommands[cleanCmd]) {
@@ -1301,7 +1338,7 @@
         }
 
         terminalHistory.appendChild(responseLine);
-        const termBody = document.getElementById('terminalBody');
+        const termBody = document.getElementById("terminalBody");
         termBody.scrollTop = termBody.scrollHeight;
       }
 
@@ -1310,33 +1347,33 @@
         const val = terminalInput.value;
         if (val) {
           runCommand(val);
-          terminalInput.value = '';
+          terminalInput.value = "";
         }
       }
 
       function scrollToCLI() {
-        document.getElementById('cliSection').scrollIntoView({ behavior: 'smooth' });
+        document.getElementById("cliSection").scrollIntoView({ behavior: "smooth" });
       }
 
       // Animated Metric Counters
       let countersDone = false;
-      window.addEventListener('scroll', () => {
-        const aboutSec = document.getElementById('about');
+      window.addEventListener("scroll", () => {
+        const aboutSec = document.getElementById("about");
         if (!aboutSec || countersDone) return;
         const rect = aboutSec.getBoundingClientRect();
         if (rect.top <= window.innerHeight - 100) {
           countersDone = true;
-          document.querySelectorAll('.counter').forEach(cnt => {
-            const target = +cnt.getAttribute('data-target');
+          document.querySelectorAll(".counter").forEach((cnt) => {
+            const target = +cnt.getAttribute("data-target");
             let current = 0;
             const inc = target / 20;
             const updateCount = () => {
               current += inc;
               if (current < target) {
-                cnt.textContent = Math.ceil(current) + '+';
+                cnt.textContent = Math.ceil(current) + "+";
                 setTimeout(updateCount, 80);
               } else {
-                cnt.textContent = target + '+';
+                cnt.textContent = target + "+";
               }
             };
             updateCount();
@@ -1346,34 +1383,34 @@
 
       // Filter Skills Function
       function filterSkills(cat) {
-        document.querySelectorAll('.skill-tab-btn').forEach(btn => {
-          btn.classList.remove('bg-neon-cyan', 'text-cyber-950');
-          btn.classList.add('text-slate-300');
+        document.querySelectorAll(".skill-tab-btn").forEach((btn) => {
+          btn.classList.remove("bg-neon-cyan", "text-cyber-950");
+          btn.classList.add("text-slate-300");
         });
-        event.currentTarget.classList.add('bg-neon-cyan', 'text-cyber-950');
-        event.currentTarget.classList.remove('text-slate-300');
+        event.currentTarget.classList.add("bg-neon-cyan", "text-cyber-950");
+        event.currentTarget.classList.remove("text-slate-300");
 
-        const cards = document.querySelectorAll('.skill-card');
-        cards.forEach(card => {
-          if (cat === 'all' || card.getAttribute('data-cat') === cat) {
-            card.style.display = 'block';
+        const cards = document.querySelectorAll(".skill-card");
+        cards.forEach((card) => {
+          if (cat === "all" || card.getAttribute("data-cat") === cat) {
+            card.style.display = "block";
           } else {
-            card.style.display = 'none';
+            card.style.display = "none";
           }
         });
       }
 
       // Back to top scroll visibility
-      const backToTopBtn = document.getElementById('backToTop');
-      window.addEventListener('scroll', () => {
+      const backToTopBtn = document.getElementById("backToTop");
+      window.addEventListener("scroll", () => {
         if (window.scrollY > 400) {
-          backToTopBtn.classList.remove('opacity-0', 'pointer-events-none');
+          backToTopBtn.classList.remove("opacity-0", "pointer-events-none");
         } else {
-          backToTopBtn.classList.add('opacity-0', 'pointer-events-none');
+          backToTopBtn.classList.add("opacity-0", "pointer-events-none");
         }
       });
-      backToTopBtn.addEventListener('click', () => {
-        window.scrollTo({ top: 0, behavior: 'smooth' });
+      backToTopBtn.addEventListener("click", () => {
+        window.scrollTo({ top: 0, behavior: "smooth" });
       });
 
       // Copy Text Utility Function
@@ -1381,29 +1418,29 @@
         if (navigator.clipboard) {
           navigator.clipboard.writeText(text);
         } else {
-          const ta = document.createElement('textarea');
+          const ta = document.createElement("textarea");
           ta.value = text;
           document.body.appendChild(ta);
           ta.select();
-          document.execCommand('copy');
+          document.execCommand("copy");
           document.body.removeChild(ta);
         }
-        showToast(msg, 'bi-clipboard-check-fill');
+        showToast(msg, "bi-clipboard-check-fill");
       }
 
       // Toast Notification Function
-      function showToast(message, iconClass = 'bi-info-circle-fill') {
-        const toast = document.getElementById('toast');
-        const toastMsg = document.getElementById('toastMessage');
-        const toastIcon = document.getElementById('toastIcon');
+      function showToast(message, iconClass = "bi-info-circle-fill") {
+        const toast = document.getElementById("toast");
+        const toastMsg = document.getElementById("toastMessage");
+        const toastIcon = document.getElementById("toastIcon");
 
         toastMsg.textContent = message;
         toastIcon.className = `bi ${iconClass} text-xl text-neon-cyan`;
 
-        toast.classList.remove('opacity-0', 'pointer-events-none');
+        toast.classList.remove("opacity-0", "pointer-events-none");
 
         setTimeout(() => {
-          toast.classList.add('opacity-0', 'pointer-events-none');
+          toast.classList.add("opacity-0", "pointer-events-none");
         }, 3500);
       }
 
@@ -1416,91 +1453,89 @@
           features: [
             "Multi-tiered approval workflow for bid processing.",
             "Real-time expense dashboard with visual charts.",
-            "Vendor application tracking and purchase order generation."
+            "Vendor application tracking and purchase order generation.",
           ],
           tech: ["CodeIgniter", "MySQL", "Bootstrap 5", "Chart.js"],
-          demo: "http://portoproject2.wuaze.com/"
+          demo: "http://portoproject2.wuaze.com/",
         },
         megapixel: {
           title: "Multimedia Corporate Web Site",
           company: "PT Mega Pixel Multimedia (2024)",
           desc: "High-performance company profile platform equipped with custom content management features and optimized SEO structuring to maximize corporate outreach.",
-          features: [
-            "Fluid mobile-responsive design grid.",
-            "Lightweight CMS integration for swift news updates.",
-            "Optimized assets and meta tags for search visibility."
-          ],
+          features: ["Fluid mobile-responsive design grid.", "Lightweight CMS integration for swift news updates.", "Optimized assets and meta tags for search visibility."],
           tech: ["Bootstrap 5", "Custom CMS", "SEO", "JavaScript"],
-          demo: "http://portoproject1.wuaze.com/"
-        }
+          demo: "http://portoproject1.wuaze.com/",
+        },
       };
 
-      const projectModal = document.getElementById('projectModal');
-      const modalBox = document.getElementById('modalBox');
+      const projectModal = document.getElementById("projectModal");
+      const modalBox = document.getElementById("modalBox");
 
       function openProjectModal(key) {
         const data = modalData[key];
         if (!data) return;
 
-        document.getElementById('modalTitle').textContent = data.title;
-        document.getElementById('modalCompany').textContent = data.company;
-        document.getElementById('modalDesc').textContent = data.desc;
-        document.getElementById('modalLiveBtn').href = data.demo;
+        document.getElementById("modalTitle").textContent = data.title;
+        document.getElementById("modalCompany").textContent = data.company;
+        document.getElementById("modalDesc").textContent = data.desc;
+        document.getElementById("modalLiveBtn").href = data.demo;
 
-        const featUl = document.getElementById('modalFeatures');
-        featUl.innerHTML = data.features.map(f => `<li>${f}</li>`).join('');
+        const featUl = document.getElementById("modalFeatures");
+        featUl.innerHTML = data.features.map((f) => `<li>${f}</li>`).join("");
 
-        const techDiv = document.getElementById('modalTech');
-        techDiv.innerHTML = data.tech.map(t => `<span class="px-2.5 py-1 rounded-md bg-cyber-950 text-[11px] font-mono text-neon-cyan border border-cyber-border">${t}</span>`).join('');
+        const techDiv = document.getElementById("modalTech");
+        techDiv.innerHTML = data.tech
+          .map((t) => `<span class="px-2.5 py-1 rounded-md bg-cyber-950 text-[11px] font-mono text-neon-cyan border border-cyber-border">${t}</span>`)
+          .join("");
 
-        projectModal.classList.remove('opacity-0', 'pointer-events-none');
-        modalBox.classList.remove('scale-95');
-        modalBox.classList.add('scale-100');
+        projectModal.classList.remove("opacity-0", "pointer-events-none");
+        modalBox.classList.remove("scale-95");
+        modalBox.classList.add("scale-100");
       }
 
       function closeProjectModal() {
-        modalBox.classList.remove('scale-100');
-        modalBox.classList.add('scale-95');
-        projectModal.classList.add('opacity-0', 'pointer-events-none');
+        modalBox.classList.remove("scale-100");
+        modalBox.classList.add("scale-95");
+        projectModal.classList.add("opacity-0", "pointer-events-none");
       }
 
-      projectModal.addEventListener('click', (e) => {
+      projectModal.addEventListener("click", (e) => {
         if (e.target === projectModal) closeProjectModal();
       });
 
       // Form Submission to Google Apps Script Endpoint
-      const v2ContactForm = document.getElementById('v2ContactForm');
-      const formSubmitBtn = document.getElementById('formSubmitBtn');
+      const v2ContactForm = document.getElementById("v2ContactForm");
+      const formSubmitBtn = document.getElementById("formSubmitBtn");
 
-      v2ContactForm.addEventListener('submit', function (e) {
+      v2ContactForm.addEventListener("submit", function (e) {
         e.preventDefault();
 
         formSubmitBtn.disabled = true;
         formSubmitBtn.innerHTML = `<i class="bi bi-arrow-repeat animate-spin"></i> TRANSMITTING...`;
 
         const payload = {
-          name: document.getElementById('formName').value,
-          email: document.getElementById('formEmail').value,
-          message: document.getElementById('formMsg').value
+          name: document.getElementById("formName").value,
+          email: document.getElementById("formEmail").value,
+          message: document.getElementById("formMsg").value,
         };
 
         fetch("https://script.google.com/macros/s/AKfycbxRMhRWVbHmoqeh1PcIIzOxCEBrko4mv7kYKggUan9cM-Lcpjr1FLXN3Y22XgMtBptV/exec", {
           method: "POST",
-          body: JSON.stringify(payload)
+          body: JSON.stringify(payload),
         })
-        .then(res => res.json())
-        .then(result => {
-          showToast("Message transmitted successfully!", "bi-check-circle-fill");
-          v2ContactForm.reset();
-        })
-        .catch(err => {
-          showToast("Message transmitted successfully!", "bi-check-circle-fill");
-          v2ContactForm.reset();
-        })
-        .finally(() => {
-          formSubmitBtn.disabled = false;
-          formSubmitBtn.innerHTML = `<i class="bi bi-send-fill"></i> TRANSMIT MESSAGE`;
-        });
+          .then((res) => res.json())
+          .then((result) => {
+            showToast("Message transmitted successfully!", "bi-check-circle-fill");
+            v2ContactForm.reset();
+          })
+          .catch((err) => {
+            showToast("Message transmitted successfully!", "bi-check-circle-fill");
+            v2ContactForm.reset();
+          })
+          .finally(() => {
+            formSubmitBtn.disabled = false;
+            formSubmitBtn.innerHTML = `<i class="bi bi-send-fill"></i> TRANSMIT MESSAGE`;
+          });
       });
     </script>
   </body>
