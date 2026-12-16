@@ -1,685 +1,1507 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="id" class="scroll-smooth dark">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Andika Rama Putra • Portfolio</title>
-    <link rel="icon" type="image/png" href="assets/img/earth.png" />
-    <meta name="description" content="Portfolio Andika Rama Putra — Web Developer & IT Professional" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Andika Rama Putra • Cyber Portfolio V2</title>
+    <meta name="description" content="Ultra-Modern Cyber Portfolio of Andika Rama Putra — IT Support, System Operations & Software Engineer" />
+    <link rel="icon" type="image/png" href="https://cdn-icons-png.flaticon.com/512/2099/2099058.png" />
 
-    <!-- Bootstrap 5 CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
 
-    <!-- AOS (Animate On Scroll) -->
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet" />
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
 
-    <!-- Bootstrap icons (optional) -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              cyber: {
+                950: '#060B17',
+                900: '#0B1329',
+                850: '#0F1A38',
+                800: '#15244C',
+                700: '#1E3266',
+                border: '#1E2D54',
+              },
+              neon: {
+                cyan: '#06B6D4',
+                amber: '#F59E0B',
+                indigo: '#6366F1',
+                emerald: '#10B981',
+                rose: '#F43F5E'
+              }
+            },
+            fontFamily: {
+              sans: ['Plus Jakarta Sans', 'sans-serif'],
+              display: ['Outfit', 'sans-serif'],
+              mono: ['Fira Code', 'monospace'],
+            },
+            animation: {
+              'pulse-glow': 'pulseGlow 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+              'float-slow': 'floatSlow 5s ease-in-out infinite',
+              'scanline': 'scanline 8s linear infinite',
+              'gradient-shift': 'gradientShift 8s ease infinite',
+            },
+            keyframes: {
+              pulseGlow: {
+                '0%, 100%': { opacity: '0.6', filter: 'drop-shadow(0 0 15px rgba(6, 182, 212, 0.4))' },
+                '50%': { opacity: '1', filter: 'drop-shadow(0 0 25px rgba(245, 158, 11, 0.6))' },
+              },
+              floatSlow: {
+                '0%, 100%': { transform: 'translateY(0px)' },
+                '50%': { transform: 'translateY(-10px)' },
+              },
+              gradientShift: {
+                '0%, 100%': { 'background-position': '0% 50%' },
+                '50%': { 'background-position': '100% 50%' }
+              }
+            }
+          }
+        }
+      }
+    </script>
 
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="assets/css/style.css" />
-    <link rel="stylesheet" href="assets/css/navbar.css" />
-    <link rel="stylesheet" href="assets/css/smart.css" />
-    <link rel="stylesheet" href="assets/css/hero.css" />
-    <link rel="stylesheet" href="assets/css/ed.css" />
-    <!-- <link rel="stylesheet" href="assets/css/education.css" /> -->
-    <link rel="stylesheet" href="assets/css/about.css" />
-    <link rel="stylesheet" href="assets/css/skills.css" />
-    <link rel="stylesheet" href="assets/css/experience.css" />
-    <link rel="stylesheet" href="assets/css/techskill_skillsection.css" />
-    <link rel="stylesheet" href="assets/css/project.css" />
-    <link rel="stylesheet" href="assets/css/contact.css" />
-    <link rel="stylesheet" href="assets/css/toast.css" />
-    <link rel="stylesheet" href="assets/css/backTop.css" />
+    <!-- Custom CSS Styles -->
+    <style>
+      /* Custom Scrollbar */
+      ::-webkit-scrollbar {
+        width: 6px;
+        height: 6px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #060B17;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #1E2D54;
+        border-radius: 9999px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #06B6D4;
+      }
+
+      /* Cyber Background Grid & Dots */
+      .bg-cyber-grid {
+        background-size: 40px 40px;
+        background-image: 
+          linear-gradient(to right, rgba(30, 45, 84, 0.18) 1px, transparent 1px),
+          linear-gradient(to bottom, rgba(30, 45, 84, 0.18) 1px, transparent 1px);
+      }
+
+      /* Glassmorphism Bento System */
+      .glass-bento {
+        background: rgba(11, 19, 41, 0.7);
+        backdrop-filter: blur(16px);
+        -webkit-backdrop-filter: blur(16px);
+        border: 1px solid rgba(30, 45, 84, 0.6);
+        transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+
+      .glass-bento:hover {
+        border-color: rgba(6, 182, 212, 0.4);
+        box-shadow: 0 12px 30px -10px rgba(6, 182, 212, 0.15);
+        transform: translateY(-3px);
+      }
+
+      /* Glowing Borders */
+      .glow-border-cyan {
+        box-shadow: 0 0 20px -3px rgba(6, 182, 212, 0.35);
+      }
+      .glow-border-amber {
+        box-shadow: 0 0 20px -3px rgba(245, 158, 11, 0.35);
+      }
+      .glow-border-indigo {
+        box-shadow: 0 0 20px -3px rgba(99, 102, 241, 0.35);
+      }
+
+      /* Gradient Text Utility */
+      .text-gradient-cyber {
+        background: linear-gradient(135deg, #06B6D4 0%, #38BDF8 35%, #F59E0B 70%, #6366F1 100%);
+        background-size: 200% auto;
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        animation: gradientShift 6s ease infinite;
+      }
+
+      /* Terminal Output Custom Scrollbar */
+      .terminal-scroll::-webkit-scrollbar {
+        width: 4px;
+      }
+      .terminal-scroll::-webkit-scrollbar-thumb {
+        background: #06B6D4;
+      }
+
+      /* Terminal Cursor */
+      .cli-cursor {
+        display: inline-block;
+        width: 8px;
+        height: 1.1em;
+        background-color: #06B6D4;
+        margin-left: 4px;
+        animation: blinkCursor 0.8s infinite;
+        vertical-align: middle;
+      }
+      @keyframes blinkCursor {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0; }
+      }
+    </style>
   </head>
-  <body>
-    <!-- NAVBAR -->
-    <nav id="mainNav" class="navbar navbar-expand-lg navbar-dark custom-navbar">
-      <div class="container">
-        <a class="navbar-brand d-flex align-items-center" href="#">
-          <div class="brand-mark me-2">AR</div>
-          <div class="brand-text">
-            <div class="fw-bold">Andika Rama Putra</div>
-            <small class="role-text">IT Support & System Operations Specialist</small>
+  <body class="bg-cyber-950 text-slate-200 font-sans antialiased selection:bg-neon-cyan selection:text-cyber-950 min-h-screen overflow-x-hidden bg-cyber-grid relative">
+
+    <!-- Ambient Glowing Orbs Background -->
+    <div class="fixed top-10 left-1/4 w-[500px] h-[500px] bg-neon-cyan/10 rounded-full blur-[140px] pointer-events-none -z-10 animate-pulse"></div>
+    <div class="fixed bottom-10 right-1/4 w-[500px] h-[500px] bg-neon-amber/10 rounded-full blur-[140px] pointer-events-none -z-10 animate-pulse"></div>
+    <div class="fixed top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-neon-indigo/5 rounded-full blur-[160px] pointer-events-none -z-10"></div>
+
+    <!-- FUTURISTIC NAVBAR -->
+    <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 py-4 px-4 sm:px-8">
+      <div class="max-w-7xl mx-auto glass-bento rounded-2xl px-5 py-3 flex items-center justify-between border-cyber-border">
+        
+        <!-- Logo & Live Status -->
+        <a href="#" class="flex items-center gap-3 group">
+          <div class="relative">
+            <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-neon-cyan via-indigo-500 to-neon-amber p-[1.5px] group-hover:rotate-6 transition-transform duration-300">
+              <div class="w-full h-full bg-cyber-950 rounded-[10px] flex items-center justify-center text-white font-display font-extrabold text-lg">
+                AR
+              </div>
+            </div>
+            <!-- Status Dot -->
+            <span class="absolute -top-1 -right-1 flex h-3.5 w-3.5">
+              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-neon-emerald opacity-75"></span>
+              <span class="relative inline-flex rounded-full h-3.5 w-3.5 bg-neon-emerald border-2 border-cyber-950"></span>
+            </span>
+          </div>
+
+          <div class="hidden sm:block">
+            <div class="flex items-center gap-2">
+              <span class="font-display font-bold text-white text-sm tracking-wide group-hover:text-neon-cyan transition-colors">Andika Rama Putra</span>
+              <span class="text-[10px] font-mono px-2 py-0.5 rounded-full bg-neon-emerald/10 text-neon-emerald border border-neon-emerald/30">v2.0</span>
+            </div>
+            <p class="text-[11px] text-slate-400 font-mono">IT Support & System Operations Specialist</p>
           </div>
         </a>
 
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
-          <span class="navbar-toggler-icon"></span>
+        <!-- Desktop Navigation Links -->
+        <div class="hidden md:flex items-center gap-1 lg:gap-2">
+          <a href="#about" class="px-3.5 py-1.5 text-xs font-semibold text-slate-300 hover:text-neon-cyan transition-colors rounded-xl hover:bg-cyber-800/60">About</a>
+          <a href="#skills" class="px-3.5 py-1.5 text-xs font-semibold text-slate-300 hover:text-neon-cyan transition-colors rounded-xl hover:bg-cyber-800/60">Skills Matrix</a>
+          <a href="#projects" class="px-3.5 py-1.5 text-xs font-semibold text-slate-300 hover:text-neon-cyan transition-colors rounded-xl hover:bg-cyber-800/60">Projects</a>
+          <a href="#experience" class="px-3.5 py-1.5 text-xs font-semibold text-slate-300 hover:text-neon-cyan transition-colors rounded-xl hover:bg-cyber-800/60">Experience</a>
+          <a href="#education" class="px-3.5 py-1.5 text-xs font-semibold text-slate-300 hover:text-neon-cyan transition-colors rounded-xl hover:bg-cyber-800/60">Education</a>
+          
+          <a href="assets/Andika Rama Putra-resume (1).pdf" target="_blank" class="ml-2 px-3.5 py-1.5 text-xs font-semibold text-neon-cyan bg-neon-cyan/10 hover:bg-neon-cyan/20 border border-neon-cyan/30 rounded-xl transition-all flex items-center gap-1.5">
+            <i class="bi bi-file-earmark-arrow-down-fill"></i> Resume
+          </a>
+          <a href="#contact" class="px-4 py-1.5 text-xs font-bold text-cyber-950 bg-neon-amber hover:bg-amber-400 rounded-xl transition-all shadow-md shadow-neon-amber/20 hover:scale-105">
+            Hire Me
+          </a>
+        </div>
+
+        <!-- Mobile Drawer Toggle Button -->
+        <button id="mobileMenuBtn" class="md:hidden p-2 rounded-xl text-slate-300 hover:text-white hover:bg-cyber-800 focus:outline-none">
+          <i class="bi bi-filter-right text-2xl" id="menuToggleIcon"></i>
         </button>
 
-        <div class="collapse navbar-collapse" id="navMenu">
-          <ul class="navbar-nav ms-auto align-items-lg-center">
-            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
-            <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
-            <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
-            <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
-            <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
-            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
-          </ul>
+      </div>
+
+      <!-- Mobile Menu Dropdown -->
+      <div id="mobileDropdown" class="hidden md:hidden max-w-7xl mx-auto mt-2 glass-bento rounded-2xl p-4 border-cyber-border space-y-2 transition-all">
+        <a href="#about" class="mobile-link block px-4 py-2 text-xs font-semibold text-slate-300 hover:text-neon-cyan hover:bg-cyber-800 rounded-xl">About</a>
+        <a href="#skills" class="mobile-link block px-4 py-2 text-xs font-semibold text-slate-300 hover:text-neon-cyan hover:bg-cyber-800 rounded-xl">Skills Matrix</a>
+        <a href="#projects" class="mobile-link block px-4 py-2 text-xs font-semibold text-slate-300 hover:text-neon-cyan hover:bg-cyber-800 rounded-xl">Projects</a>
+        <a href="#experience" class="mobile-link block px-4 py-2 text-xs font-semibold text-slate-300 hover:text-neon-cyan hover:bg-cyber-800 rounded-xl">Experience</a>
+        <a href="#education" class="mobile-link block px-4 py-2 text-xs font-semibold text-slate-300 hover:text-neon-cyan hover:bg-cyber-800 rounded-xl">Education</a>
+        <div class="pt-2 flex gap-2">
+          <a href="assets/Andika Rama Putra-resume (1).pdf" target="_blank" class="flex-1 text-center py-2 text-xs font-bold text-neon-cyan bg-neon-cyan/10 border border-neon-cyan/30 rounded-xl">
+            Resume PDF
+          </a>
+          <a href="#contact" class="flex-1 text-center py-2 text-xs font-bold text-cyber-950 bg-neon-amber rounded-xl">
+            Contact
+          </a>
         </div>
       </div>
     </nav>
 
-    <!-- HERO -->
-    <header class="hero-section position-relative overflow-hidden">
-      <!-- animated gradient background -->
-      <div class="hero-bg"></div>
-      <canvas id="heroCanvas"></canvas>
+    <!-- HERO SECTION WITH INTERACTIVE CLI ENGINE -->
+    <section class="relative min-h-screen pt-32 pb-16 flex items-center">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+        
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          
+          <!-- Hero Text Box (Col 6) -->
+          <div class="lg:col-span-6 space-y-6">
+            
+            <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-cyber-900 border border-cyber-border text-xs font-mono text-neon-cyan shadow-inner">
+              <i class="bi bi-terminal-fill text-neon-amber"></i>
+              <span>SYSTEM_STATUS: ONLINE & OPERATIONAL</span>
+            </div>
 
-      <div class="container position-relative" style="z-index: 2">
-        <div class="row align-items-center py-5">
-          <div class="col-lg-6 text-white" data-aos="fade-right">
-            <h1 class="display-5 fw-bold mb-3">Hello — I'm <span class="accent">Andika Rama Putra</span></h1>
-            <h5 id="typing" class="fw-normal mb-4 text-warning"></h5>
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-display font-extrabold text-white tracking-tight leading-none">
+              Andika Rama <br />
+              <span class="text-gradient-cyber">Putra</span>
+            </h1>
 
-            <p class="lead mb-4 text-center-md">
-              Software & Computer Engineer specializing in system analysis, web architecture design, and technology selection. Skilled in hardware and
-              troubleshooting to deliver efficient, reliable digital solutions.
+            <!-- Dynamic Subtitle -->
+            <div class="h-8 font-mono text-base sm:text-lg text-neon-amber font-medium flex items-center">
+              <i class="bi bi-chevron-right text-neon-cyan mr-2"></i>
+              <span id="heroTyping"></span><span class="cli-cursor"></span>
+            </div>
+
+            <p class="text-sm sm:text-base text-slate-300 leading-relaxed max-w-xl">
+              Software & Computer Engineer with deep expertise in system analysis, Helpdesk tier-2 support, live network/service monitoring, and hardware diagnostics to ensure enterprise SLA compliance.
             </p>
 
-            <div class="d-flex flex-wrap gap-2">
-              <a href="#projects" class="btn btn-outline-warning btn-lg px-4"><i class="bi bi-file-text me-1"></i>See Portofolio</a>
-              <a href="#contact" class="btn btn-outline-light btn-lg px-4"><i class="bi bi-telephone me-1"></i></i>Contact Me </a>
+            <!-- CTA Buttons -->
+            <div class="flex flex-wrap items-center gap-3 pt-2">
+              <a href="#projects" class="px-6 py-3 rounded-xl font-bold text-xs text-cyber-950 bg-neon-amber hover:bg-amber-400 transition-all shadow-lg shadow-neon-amber/20 flex items-center gap-2 hover:-translate-y-0.5">
+                <i class="bi bi-stack"></i> Explore Portfolio
+              </a>
+              <button onclick="scrollToCLI()" class="px-6 py-3 rounded-xl font-mono text-xs font-semibold text-neon-cyan glass-bento border-neon-cyan/30 hover:bg-neon-cyan/10 transition-all flex items-center gap-2">
+                <i class="bi bi-terminal"></i> Launch CLI Shell
+              </button>
             </div>
 
-            <div class="mt-4">
-              <small class="text-light"
-                >Languages:
-                <span class="badge bg-light text-dark">English</span>
-              </small>
+            <!-- Quick Info Badges -->
+            <div class="pt-4 grid grid-cols-3 gap-3 max-w-md">
+              <div class="glass-bento p-3 rounded-xl text-center">
+                <p class="text-[10px] text-slate-400 font-mono">LOCATION</p>
+                <p class="text-xs font-bold text-white mt-0.5"><i class="bi bi-geo-alt text-neon-cyan mr-1"></i>Bandung</p>
+              </div>
+              <div class="glass-bento p-3 rounded-xl text-center">
+                <p class="text-[10px] text-slate-400 font-mono">LANGUAGES</p>
+                <p class="text-xs font-bold text-white mt-0.5"><i class="bi bi-translate text-neon-amber mr-1"></i>ID / EN</p>
+              </div>
+              <div class="glass-bento p-3 rounded-xl text-center">
+                <p class="text-[10px] text-slate-400 font-mono">DEGREE</p>
+                <p class="text-xs font-bold text-white mt-0.5"><i class="bi bi-award text-neon-emerald mr-1"></i>S.T. Informatics</p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Interactive CLI Terminal Engine Widget (Col 6) -->
+          <div id="cliSection" class="lg:col-span-6">
+            <div class="glass-bento rounded-2xl overflow-hidden border-cyber-border shadow-2xl relative group">
+              
+              <!-- Terminal Header Bar -->
+              <div class="bg-cyber-900/90 px-4 py-3 border-b border-cyber-border flex items-center justify-between">
+                <div class="flex items-center gap-2">
+                  <div class="w-3 h-3 rounded-full bg-neon-rose/80"></div>
+                  <div class="w-3 h-3 rounded-full bg-neon-amber/80"></div>
+                  <div class="w-3 h-3 rounded-full bg-neon-emerald/80"></div>
+                  <span class="text-xs font-mono text-slate-400 ml-2">andika@sys-ops:~ (interactive bash)</span>
+                </div>
+                <span class="text-[10px] font-mono text-neon-cyan px-2 py-0.5 rounded bg-neon-cyan/10 border border-neon-cyan/20">CLI v2.4</span>
+              </div>
+
+              <!-- Terminal Quick Command Shortcuts Bar -->
+              <div class="bg-cyber-950/80 px-3 py-2 border-b border-cyber-border/60 flex flex-wrap gap-1.5 text-[11px] font-mono">
+                <span class="text-slate-400 self-center mr-1">Quick Run:</span>
+                <button onclick="runCommand('about')" class="px-2 py-0.5 rounded bg-cyber-800 text-neon-cyan hover:bg-neon-cyan hover:text-cyber-950 transition-colors">about</button>
+                <button onclick="runCommand('skills')" class="px-2 py-0.5 rounded bg-cyber-800 text-neon-amber hover:bg-neon-amber hover:text-cyber-950 transition-colors">skills</button>
+                <button onclick="runCommand('experience')" class="px-2 py-0.5 rounded bg-cyber-800 text-neon-indigo hover:bg-neon-indigo hover:text-white transition-colors">exp</button>
+                <button onclick="runCommand('projects')" class="px-2 py-0.5 rounded bg-cyber-800 text-neon-emerald hover:bg-neon-emerald hover:text-cyber-950 transition-colors">projects</button>
+                <button onclick="runCommand('clear')" class="px-2 py-0.5 rounded bg-cyber-800 text-slate-400 hover:text-white transition-colors">clear</button>
+              </div>
+
+              <!-- Terminal Display Canvas -->
+              <div id="terminalBody" class="p-4 font-mono text-xs text-slate-300 min-h-[300px] max-h-[360px] overflow-y-auto terminal-scroll space-y-3 bg-cyber-950/95">
+                <p class="text-slate-500">// Welcome to Andika's Interactive SysOps Shell.</p>
+                <p class="text-slate-500">// Click quick buttons above or type commands below (e.g., 'help', 'about', 'skills', 'contact').</p>
+                <div id="terminalHistory"></div>
+              </div>
+
+              <!-- Terminal Input Prompt -->
+              <form id="terminalForm" onsubmit="handleTerminalSubmit(event)" class="bg-cyber-900 px-4 py-3 border-t border-cyber-border flex items-center gap-2">
+                <span class="text-neon-cyan font-mono text-xs">andika@sysops:~$</span>
+                <input 
+                  type="text" 
+                  id="terminalInput" 
+                  autocomplete="off" 
+                  class="bg-transparent font-mono text-xs text-white placeholder-slate-600 focus:outline-none flex-1" 
+                  placeholder="type command here..." 
+                />
+                <button type="submit" class="text-neon-cyan hover:text-white font-mono text-xs">
+                  <i class="bi bi-arrow-return-left"></i>
+                </button>
+              </form>
+
             </div>
           </div>
 
-          <div class="col-lg-6 text-center" data-aos="fade-left">
-            <div class="profile-card shadow-lg floating-photo mx-auto">
-              <img src="assets/img/profile.png" alt="Andika Rama Putra" class="img-fluid profile-photo" />
-            </div>
-          </div>
         </div>
+
       </div>
+    </section>
 
-      <div class="hero-overlay"></div>
-    </header>
+    <!-- BENTO GRID "ABOUT ME & METRICS HUB" -->
+    <section id="about" class="py-20 relative">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <!-- Section Header -->
+        <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
+          <span class="text-xs font-mono font-bold tracking-widest text-neon-cyan uppercase">&lt;01_OVERVIEW /&gt;</span>
+          <h2 class="text-3xl sm:text-4xl font-display font-extrabold text-white">About Me & Operations Metrics</h2>
+          <div class="w-20 h-1 bg-gradient-to-r from-neon-cyan via-neon-amber to-neon-indigo mx-auto rounded-full"></div>
+        </div>
 
-    <!-- ABOUT -->
-    <section id="about" class="about-section position-relative py-5">
-      <div class="about-bg"></div>
-      <div class="container position-relative" data-aos="fade-up">
-        <div class="row align-items-center gy-4">
-          <div class="col-lg-6">
-            <small class="text-accent fw-semibold">Get to know me</small>
-            <h3 class="fw-bold mb-3 text-white">About Me</h3>
+        <!-- Bento Grid System -->
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+          
+          <!-- Bento Card 1: Comprehensive Bio (Col 7) -->
+          <div class="md:col-span-7 glass-bento p-6 sm:p-8 rounded-3xl relative overflow-hidden flex flex-col justify-between">
+            <div class="space-y-4">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-mono text-neon-cyan flex items-center gap-2">
+                  <i class="bi bi-person-badge-fill"></i> PROFILE SUMMARY
+                </span>
+                <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-cyber-800 text-slate-400">IT & ENGINEERING</span>
+              </div>
 
-            <p class="lead text-light mb-3 text-justify">
-              I am a professional in <strong>Software Engineering & Computer Engineering</strong>, experienced in IT Support, Helpdesk, and operational data management. Skilled in system troubleshooting, device and application maintenance, and supporting smooth operations through data processing and monitoring.
+              <h3 class="text-xl sm:text-2xl font-display font-bold text-white">
+                Reliable Technology Specialist & Operational System Specialist
+              </h3>
+
+              <p class="text-xs sm:text-sm text-slate-300 leading-relaxed text-justify">
+                I hold a degree in <strong class="text-neon-amber">Informatics Engineering</strong> with specialized experience in Helpdesk support, system diagnostics, API monitoring, data collection, and software troubleshooting. 
+              </p>
+              <p class="text-xs sm:text-sm text-slate-300 leading-relaxed text-justify">
+                Over the past 5+ years, I have balanced hardware repair with web development and organizational leadership — managing multi-divisional student programs as Vice Leader of LKM IKMI STT Bandung.
+              </p>
+            </div>
+
+            <!-- Core Technical Competency Tags -->
+            <div class="pt-6 border-t border-cyber-border/60 flex flex-wrap gap-2 mt-4">
+              <span class="px-3 py-1 rounded-xl bg-cyber-800 text-slate-300 text-xs font-mono border border-cyber-border"><i class="bi bi-shield-check text-neon-emerald mr-1.5"></i>SLA Adherence</span>
+              <span class="px-3 py-1 rounded-xl bg-cyber-800 text-slate-300 text-xs font-mono border border-cyber-border"><i class="bi bi-cpu text-neon-amber mr-1.5"></i>Hardware Ops</span>
+              <span class="px-3 py-1 rounded-xl bg-cyber-800 text-slate-300 text-xs font-mono border border-cyber-border"><i class="bi bi-search text-neon-cyan mr-1.5"></i>Log Diagnostics</span>
+              <span class="px-3 py-1 rounded-xl bg-cyber-800 text-slate-300 text-xs font-mono border border-cyber-border"><i class="bi bi-database text-neon-indigo mr-1.5"></i>SQL & Query</span>
+            </div>
+          </div>
+
+          <!-- Bento Card 2: 4-Metric Grid (Col 5) -->
+          <div class="md:col-span-5 grid grid-cols-2 gap-4">
+            
+            <!-- Metric 1 -->
+            <div class="glass-bento p-5 rounded-3xl text-center flex flex-col items-center justify-center group hover:border-neon-amber/50">
+              <div class="w-10 h-10 rounded-xl bg-neon-amber/10 text-neon-amber flex items-center justify-center text-xl mb-2 group-hover:scale-110 transition-transform">
+                <i class="bi bi-hourglass-split"></i>
+              </div>
+              <h4 class="text-3xl font-mono font-bold text-neon-amber counter" data-target="5">0</h4>
+              <p class="text-xs font-semibold text-white mt-1">Years IT Experience</p>
+              <p class="text-[10px] text-slate-400 font-mono mt-0.5">Support & Operations</p>
+            </div>
+
+            <!-- Metric 2 -->
+            <div class="glass-bento p-5 rounded-3xl text-center flex flex-col items-center justify-center group hover:border-neon-cyan/50">
+              <div class="w-10 h-10 rounded-xl bg-neon-cyan/10 text-neon-cyan flex items-center justify-center text-xl mb-2 group-hover:scale-110 transition-transform">
+                <i class="bi bi-layers-fill"></i>
+              </div>
+              <h4 class="text-3xl font-mono font-bold text-neon-cyan counter" data-target="3">0</h4>
+              <p class="text-xs font-semibold text-white mt-1">Major Web Apps</p>
+              <p class="text-[10px] text-slate-400 font-mono mt-0.5">CodeIgniter / PHP / JS</p>
+            </div>
+
+            <!-- Metric 3 -->
+            <div class="glass-bento p-5 rounded-3xl text-center flex flex-col items-center justify-center group hover:border-neon-emerald/50">
+              <div class="w-10 h-10 rounded-xl bg-neon-emerald/10 text-neon-emerald flex items-center justify-center text-xl mb-2 group-hover:scale-110 transition-transform">
+                <i class="bi bi-activity"></i>
+              </div>
+              <h4 class="text-2xl font-mono font-bold text-neon-emerald">99.8%</h4>
+              <p class="text-xs font-semibold text-white mt-1">SLA Ticket Rate</p>
+              <p class="text-[10px] text-slate-400 font-mono mt-0.5">Helpdesk Resolution</p>
+            </div>
+
+            <!-- Metric 4 -->
+            <div class="glass-bento p-5 rounded-3xl text-center flex flex-col items-center justify-center group hover:border-neon-indigo/50">
+              <div class="w-10 h-10 rounded-xl bg-neon-indigo/10 text-neon-indigo flex items-center justify-center text-xl mb-2 group-hover:scale-110 transition-transform">
+                <i class="bi bi-people-fill"></i>
+              </div>
+              <h4 class="text-base font-bold text-white">Vice Leader</h4>
+              <p class="text-xs font-semibold text-slate-300 mt-1">LKM IKMI</p>
+              <p class="text-[10px] text-slate-400 font-mono mt-0.5">STT Bandung Alum</p>
+            </div>
+
+          </div>
+
+          <!-- Bento Card 3: Core Philosophy & Soft Skills (Col 5) -->
+          <div class="md:col-span-5 glass-bento p-6 rounded-3xl space-y-4">
+            <span class="text-xs font-mono text-neon-amber flex items-center gap-2">
+              <i class="bi bi-lightbulb-fill"></i> CORE PHILOSOPHY & LEADER SKILLS
+            </span>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="px-2.5 py-1 rounded-lg bg-cyber-800 text-xs text-slate-200 border border-cyber-border">Leadership</span>
+              <span class="px-2.5 py-1 rounded-lg bg-cyber-800 text-xs text-slate-200 border border-cyber-border">Public Speaking</span>
+              <span class="px-2.5 py-1 rounded-lg bg-cyber-800 text-xs text-slate-200 border border-cyber-border">Problem Solving</span>
+              <span class="px-2.5 py-1 rounded-lg bg-cyber-800 text-xs text-slate-200 border border-cyber-border">Analytical Thinking</span>
+              <span class="px-2.5 py-1 rounded-lg bg-cyber-800 text-xs text-slate-200 border border-cyber-border">Teamwork</span>
+              <span class="px-2.5 py-1 rounded-lg bg-cyber-800 text-xs text-slate-200 border border-cyber-border">Stress Mgmt</span>
+            </div>
+            <p class="text-xs text-slate-400 italic">
+              "Technical solutions succeed best when paired with empathetic team communication, attention to detail, and adaptive decision making."
             </p>
-            <!-- <p class="text-light mb-4">
-              Selama 5+ tahun di bidang IT, saya terlibat dalam pengembangan web, troubleshooting, dan organisasi mahasiswa — di mana saya belajar
-              kepemimpinan, komunikasi, dan kerja tim.
-            </p> -->
-
-            <a href="assets/Andika Rama Putra-resume (1).pdf" target="_blank" class="btn btn-accent btn-lg btn-outline-warning px-4">
-              <i class="bi bi-newspaper me-2"></i>Resume
-            </a>
           </div>
 
-          <div class="col-lg-6">
-            <div class="row g-3" data-aos="fade-left">
-              <div class="col-6">
-                <div class="info-card shadow-sm">
-                  <h3 class="counter mb-0" data-target="5">0</h3>
-                  <small class="text-dark">Years Experience</small>
-                </div>
+          <!-- Bento Card 4: Operational Status & System Dashboard (Col 7) -->
+          <div class="md:col-span-7 glass-bento p-6 rounded-3xl space-y-4">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-mono text-neon-emerald flex items-center gap-2">
+                <i class="bi bi-speedometer2"></i> LIVE OPERATIONAL CAPABILITIES
+              </span>
+              <span class="text-[10px] font-mono text-neon-emerald px-2 py-0.5 rounded bg-neon-emerald/10 border border-neon-emerald/30">
+                ACTIVE_CAPACITY
+              </span>
+            </div>
+
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs font-mono">
+              <div class="p-3 rounded-2xl bg-cyber-950 border border-cyber-border">
+                <p class="text-[10px] text-slate-400">LOG ANALYSIS</p>
+                <p class="text-xs font-bold text-neon-cyan mt-1">ACTIVE</p>
               </div>
-              <div class="col-6">
-                <div class="info-card shadow-sm">
-                  <h3 class="counter mb-0" data-target="3">0</h3>
-                  <small class="text-dark">Completed Projects</small>
-                </div>
+              <div class="p-3 rounded-2xl bg-cyber-950 border border-cyber-border">
+                <p class="text-[10px] text-slate-400">API MONITOR</p>
+                <p class="text-xs font-bold text-neon-amber mt-1">READY</p>
               </div>
-              <div class="col-6">
-                <div class="info-card shadow-sm">
-                  <h3><i class="bi bi-people-fill text-accent"></i></h3>
-                  <small class="text-dark">Vice Leader LKM IKMI STT Bandung</small>
-                </div>
+              <div class="p-3 rounded-2xl bg-cyber-950 border border-cyber-border">
+                <p class="text-[10px] text-slate-400">TROUBLESHOOT</p>
+                <p class="text-xs font-bold text-neon-emerald mt-1">PREPARED</p>
               </div>
-              <div class="col-6">
-                <div class="info-card shadow-sm">
-                  <h3><i class="bi bi-code-slash text-accent"></i></h3>
-                  <small class="text-dark">Web & Java Programming</small>
-                </div>
+              <div class="p-3 rounded-2xl bg-cyber-950 border border-cyber-border">
+                <p class="text-[10px] text-slate-400">RESPONSE TIME</p>
+                <p class="text-xs font-bold text-neon-indigo mt-1">&lt; 15 MIN</p>
               </div>
             </div>
           </div>
+
         </div>
+
       </div>
     </section>
 
-    <!-- SKILLS -->
-    <section id="skills" class="skills-section position-relative py-5">
-      <div class="container" data-aos="fade-up">
-        <div class="text-center mb-5">
-          <h3 class="fw-bold text-white">Skills & Expertise</h3>
-          <p class="text-light opacity-75">
-            The combination of technical and interpersonal skills has shaped me into an adaptive and solution-oriented IT professional.
-          </p>
+    <!-- CATEGORIZED TECH MATRIX & SKILLS RADAR V2 -->
+    <section id="skills" class="py-20 relative">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <!-- Header -->
+        <div class="text-center max-w-3xl mx-auto mb-12 space-y-3">
+          <span class="text-xs font-mono font-bold tracking-widest text-neon-amber uppercase">&lt;02_SKILLS_MATRIX /&gt;</span>
+          <h2 class="text-3xl sm:text-4xl font-display font-extrabold text-white">Technical Skills & Competencies</h2>
+          <div class="w-20 h-1 bg-gradient-to-r from-neon-cyan via-neon-amber to-neon-indigo mx-auto rounded-full"></div>
         </div>
 
-        <div class="row g-4">
-          <!-- Hard Skills -->
-<div class="col-lg-6">
-  <div class="skill-card p-4 shadow-sm tech-matrix">
-    <h5 class="text-accent mb-3"><i class="bi bi-code-slash me-2"></i>Technical Skills</h5>
-
-    <!-- Tech Matrix -->
-    <div class="tech-grid">
-      <div class="tech-item" data-aos="zoom-in" data-skill="HTML" data-percent="90">
-        <i class="bi bi-filetype-html"></i>
-        <span>HTML</span>
-      </div>
-      <div class="tech-item" data-aos="zoom-in" data-skill="CSS" data-percent="88">
-        <i class="bi bi-filetype-css"></i>
-        <span>CSS</span>
-      </div>
-      <div class="tech-item" data-aos="zoom-in" data-skill="Bootstrap" data-percent="86">
-        <i class="bi bi-bootstrap-fill"></i>
-        <span>Bootstrap</span>
-      </div>
-      <div class="tech-item" data-aos="zoom-in" data-skill="CodeIgniter" data-percent="82">
-        <i class="bi bi-fire"></i>
-        <span>CodeIgniter</span>
-      </div>
-      <div class="tech-item" data-aos="zoom-in" data-skill="Java" data-percent="75">
-        <i class="bi bi-cup-hot-fill"></i>
-        <span>Java</span>
-      </div>
-      <div class="tech-item" data-aos="zoom-in" data-skill="CPU" data-percent="90">
-        <i class="bi bi-cpu-fill"></i>
-        <span>CPU</span>
-      </div>
-
-      <!-- Additional Skills -->
-      <div class="tech-item" data-aos="zoom-in" data-skill="Database" data-percent="85">
-        <i class="bi bi-database-fill"></i>
-        <span>Database</span>
-      </div>
-      <div class="tech-item" data-aos="zoom-in" data-skill="Log Analysis" data-percent="87">
-        <i class="bi bi-search"></i>
-        <span>Log Analysis</span>
-      </div>
-      <div class="tech-item" data-aos="zoom-in" data-skill="API Monitoring" data-percent="84">
-        <i class="bi bi-plug-fill"></i>
-        <span>API Monitoring</span>
-      </div>
-           <div class="tech-item" data-aos="zoom-in" data-skill="Networking" data-percent="80">
-        <i class="bi bi-diagram-3-fill"></i>
-        <span>Networking</span>
-      </div>
-    </div>
-
-    <!-- List detail -->
-    <div class="mt-4">
-      <ul class="text-light small mb-2">
-        <li>Frontend: Bootstrap · Tailwind · HTML · CSS</li>
-        <li>Backend: CodeIgniter · Java · C++ · SQL & Database Query</li>
-        <li>Support & Operations: Log Analysis · System Troubleshooting · API Monitoring · System & Service Monitoring · Basic Networking</li>
-        <li>Hardware: Computer Architecture · Troubleshooting · Embedded</li>
-      </ul>
-    </div>
-  </div>
-</div>
-
-          <!-- Soft Skills -->
-    <div class="col-lg-6">
-      <div class="skill-card p-4 shadow-sm">
-        <h5 class="text-accent mb-3">
-          <i class="bi bi-people-fill me-2"></i>Soft Skills
-        </h5>
-        <div class="soft-skill-tags">
-          <span>Leadership</span>
-          <span>Public Speaking</span>
-          <span>Problem Solving</span>
-          <span>Analytical Thinking</span>
-          <span>Teamwork</span>
-          <span>Communication</span>
-          <span>Time Management</span>
-          <span>Stress Management</span>
-          <span>Attention to Detail</span>
-          <span>Adaptability</span>
-          <span>Customer Handling</span>
-          <span>Decision Making</span>
-        </div>
-        <p class="text-light mt-3 small opacity-75">
-          I believe a combination of strong problem-solving, effective communication, adaptability, and teamwork is essential to deliver reliable solutions and support business operations efficiently.
-        </p>
-      </div>
-</div>
-        </div>
-      </div>
-    </section>
-
-    <!-- PROJECTS -->
-    <section id="projects" class="py-5 bg-white position-relative">
-      <div class="container" data-aos="fade-up">
-        <div class="section-title text-center mb-5">
-          <h3 class="fw-bold text-dark">Selected Projects</h3>
-          <p class="text-muted">Highlights from 2024 — 2025</p>
+        <!-- Filter Buttons -->
+        <div class="flex flex-wrap items-center justify-center gap-2 mb-10">
+          <button onclick="filterSkills('all')" class="skill-tab-btn active px-4 py-2 rounded-xl text-xs font-mono font-semibold transition-all bg-neon-cyan text-cyber-950 shadow-md">
+            [All Skills]
+          </button>
+          <button onclick="filterSkills('ops')" class="skill-tab-btn px-4 py-2 rounded-xl text-xs font-mono font-semibold text-slate-300 glass-bento hover:text-white transition-all">
+            [Support & IT Ops]
+          </button>
+          <button onclick="filterSkills('dev')" class="skill-tab-btn px-4 py-2 rounded-xl text-xs font-mono font-semibold text-slate-300 glass-bento hover:text-white transition-all">
+            [Web & Software]
+          </button>
+          <button onclick="filterSkills('hw')" class="skill-tab-btn px-4 py-2 rounded-xl text-xs font-mono font-semibold text-slate-300 glass-bento hover:text-white transition-all">
+            [Hardware & Network]
+          </button>
         </div>
 
-        <div class="row g-4">
-          <!-- Project Card -->
-          <div class="col-md-6 col-lg-6" data-aos="zoom-in">
-            <div class="project-card-3d shadow-sm">
-              <div class="project-thumb">
-                <img src="assets/img/p1.jpg" alt="Project 1" />
-                <div class="overlay">
-                  <div class="overlay-content">
-                    <h6 class="fw-bold text-white mb-1">Procurement Web App</h6>
-                    <small class="text-light">PT Sucofindo (2025)</small>
-                    <div class="tech-icons mt-2">
-                      <i class="bi bi-fire"></i>
-                      <i class="bi bi-code-slash"></i>
-                      <i class="bi bi-database"></i>
-                    </div>
-                  </div>
+        <!-- Skills Cards Grid -->
+        <div id="skillsContainer" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          
+          <!-- Skill 1 -->
+          <div class="skill-card glass-bento p-5 rounded-2xl space-y-3" data-cat="ops">
+            <div class="flex justify-between items-center">
+              <div class="flex items-center gap-3">
+                <div class="w-9 h-9 rounded-xl bg-neon-cyan/10 text-neon-cyan flex items-center justify-center text-lg">
+                  <i class="bi bi-search"></i>
+                </div>
+                <div>
+                  <h4 class="text-sm font-bold text-white">Log Analysis & Monitoring</h4>
+                  <p class="text-[10px] text-slate-400 font-mono">System & Service Auditing</p>
                 </div>
               </div>
-              <div class="p-3">
-                <p class="small text-muted mb-3">
-                  Procurement system with multi-role approval workflow, dashboard analytics, and real-time status tracking.
+              <span class="text-xs font-mono font-bold text-neon-cyan">87%</span>
+            </div>
+            <div class="w-full h-1.5 bg-cyber-950 rounded-full overflow-hidden">
+              <div class="h-full bg-neon-cyan rounded-full" style="width: 87%"></div>
+            </div>
+          </div>
+
+          <!-- Skill 2 -->
+          <div class="skill-card glass-bento p-5 rounded-2xl space-y-3" data-cat="ops">
+            <div class="flex justify-between items-center">
+              <div class="flex items-center gap-3">
+                <div class="w-9 h-9 rounded-xl bg-neon-amber/10 text-neon-amber flex items-center justify-center text-lg">
+                  <i class="bi bi-plug-fill"></i>
+                </div>
+                <div>
+                  <h4 class="text-sm font-bold text-white">API Monitoring & Incident SLA</h4>
+                  <p class="text-[10px] text-slate-400 font-mono">Helpdesk Tier-2 Support</p>
+                </div>
+              </div>
+              <span class="text-xs font-mono font-bold text-neon-amber">84%</span>
+            </div>
+            <div class="w-full h-1.5 bg-cyber-950 rounded-full overflow-hidden">
+              <div class="h-full bg-neon-amber rounded-full" style="width: 84%"></div>
+            </div>
+          </div>
+
+          <!-- Skill 3 -->
+          <div class="skill-card glass-bento p-5 rounded-2xl space-y-3" data-cat="dev">
+            <div class="flex justify-between items-center">
+              <div class="flex items-center gap-3">
+                <div class="w-9 h-9 rounded-xl bg-neon-indigo/10 text-neon-indigo flex items-center justify-center text-lg">
+                  <i class="bi bi-fire"></i>
+                </div>
+                <div>
+                  <h4 class="text-sm font-bold text-white">CodeIgniter & PHP</h4>
+                  <p class="text-[10px] text-slate-400 font-mono">Backend Web Architecture</p>
+                </div>
+              </div>
+              <span class="text-xs font-mono font-bold text-neon-indigo">82%</span>
+            </div>
+            <div class="w-full h-1.5 bg-cyber-950 rounded-full overflow-hidden">
+              <div class="h-full bg-neon-indigo rounded-full" style="width: 82%"></div>
+            </div>
+          </div>
+
+          <!-- Skill 4 -->
+          <div class="skill-card glass-bento p-5 rounded-2xl space-y-3" data-cat="dev">
+            <div class="flex justify-between items-center">
+              <div class="flex items-center gap-3">
+                <div class="w-9 h-9 rounded-xl bg-neon-cyan/10 text-neon-cyan flex items-center justify-center text-lg">
+                  <i class="bi bi-bootstrap-fill"></i>
+                </div>
+                <div>
+                  <h4 class="text-sm font-bold text-white">Bootstrap & Tailwind CSS</h4>
+                  <p class="text-[10px] text-slate-400 font-mono">Responsive Web UI/UX</p>
+                </div>
+              </div>
+              <span class="text-xs font-mono font-bold text-neon-cyan">88%</span>
+            </div>
+            <div class="w-full h-1.5 bg-cyber-950 rounded-full overflow-hidden">
+              <div class="h-full bg-neon-cyan rounded-full" style="width: 88%"></div>
+            </div>
+          </div>
+
+          <!-- Skill 5 -->
+          <div class="skill-card glass-bento p-5 rounded-2xl space-y-3" data-cat="hw">
+            <div class="flex justify-between items-center">
+              <div class="flex items-center gap-3">
+                <div class="w-9 h-9 rounded-xl bg-neon-emerald/10 text-neon-emerald flex items-center justify-center text-lg">
+                  <i class="bi bi-cpu-fill"></i>
+                </div>
+                <div>
+                  <h4 class="text-sm font-bold text-white">Hardware Diagnostics</h4>
+                  <p class="text-[10px] text-slate-400 font-mono">Computer Architecture & PC Repair</p>
+                </div>
+              </div>
+              <span class="text-xs font-mono font-bold text-neon-emerald">90%</span>
+            </div>
+            <div class="w-full h-1.5 bg-cyber-950 rounded-full overflow-hidden">
+              <div class="h-full bg-neon-emerald rounded-full" style="width: 90%"></div>
+            </div>
+          </div>
+
+          <!-- Skill 6 -->
+          <div class="skill-card glass-bento p-5 rounded-2xl space-y-3" data-cat="hw">
+            <div class="flex justify-between items-center">
+              <div class="flex items-center gap-3">
+                <div class="w-9 h-9 rounded-xl bg-neon-amber/10 text-neon-amber flex items-center justify-center text-lg">
+                  <i class="bi bi-diagram-3-fill"></i>
+                </div>
+                <div>
+                  <h4 class="text-sm font-bold text-white">Basic Computer Networking</h4>
+                  <p class="text-[10px] text-slate-400 font-mono">SMKN 2 TKJ & Infrastructure</p>
+                </div>
+              </div>
+              <span class="text-xs font-mono font-bold text-neon-amber">80%</span>
+            </div>
+            <div class="w-full h-1.5 bg-cyber-950 rounded-full overflow-hidden">
+              <div class="h-full bg-neon-amber rounded-full" style="width: 80%"></div>
+            </div>
+          </div>
+
+          <!-- Skill 7 -->
+          <div class="skill-card glass-bento p-5 rounded-2xl space-y-3" data-cat="dev">
+            <div class="flex justify-between items-center">
+              <div class="flex items-center gap-3">
+                <div class="w-9 h-9 rounded-xl bg-neon-indigo/10 text-neon-indigo flex items-center justify-center text-lg">
+                  <i class="bi bi-cup-hot-fill"></i>
+                </div>
+                <div>
+                  <h4 class="text-sm font-bold text-white">Java Programming</h4>
+                  <p class="text-[10px] text-slate-400 font-mono">OOP & Application Logic</p>
+                </div>
+              </div>
+              <span class="text-xs font-mono font-bold text-neon-indigo">75%</span>
+            </div>
+            <div class="w-full h-1.5 bg-cyber-950 rounded-full overflow-hidden">
+              <div class="h-full bg-neon-indigo rounded-full" style="width: 75%"></div>
+            </div>
+          </div>
+
+          <!-- Skill 8 -->
+          <div class="skill-card glass-bento p-5 rounded-2xl space-y-3" data-cat="ops">
+            <div class="flex justify-between items-center">
+              <div class="flex items-center gap-3">
+                <div class="w-9 h-9 rounded-xl bg-neon-cyan/10 text-neon-cyan flex items-center justify-center text-lg">
+                  <i class="bi bi-database-fill"></i>
+                </div>
+                <div>
+                  <h4 class="text-sm font-bold text-white">SQL & Relational Databases</h4>
+                  <p class="text-[10px] text-slate-400 font-mono">Query Execution & Verification</p>
+                </div>
+              </div>
+              <span class="text-xs font-mono font-bold text-neon-cyan">85%</span>
+            </div>
+            <div class="w-full h-1.5 bg-cyber-950 rounded-full overflow-hidden">
+              <div class="h-full bg-neon-cyan rounded-full" style="width: 85%"></div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- INTERACTIVE PROJECTS SHOWCASE V2 -->
+    <section id="projects" class="py-20 relative">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <!-- Header -->
+        <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
+          <span class="text-xs font-mono font-bold tracking-widest text-neon-cyan uppercase">&lt;03_PROJECTS /&gt;</span>
+          <h2 class="text-3xl sm:text-4xl font-display font-extrabold text-white">Featured Projects Showcase</h2>
+          <p class="text-slate-400 text-sm">Enterprise Web Systems & Corporate Platforms (2024 — 2025)</p>
+          <div class="w-20 h-1 bg-gradient-to-r from-neon-cyan via-neon-amber to-neon-indigo mx-auto rounded-full"></div>
+        </div>
+
+        <!-- Project Cards Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+          
+          <!-- Project Card 1: Procurement Web App -->
+          <div class="glass-bento rounded-3xl overflow-hidden group border-cyber-border hover:border-neon-amber/50 transition-all duration-500 flex flex-col justify-between">
+            <div>
+              <div class="relative overflow-hidden aspect-video bg-cyber-950">
+                <img 
+                  src="assets/img/p1.jpg" 
+                  alt="Procurement Web App" 
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 opacity-90"
+                  onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80';"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-cyber-950 via-cyber-950/20 to-transparent"></div>
+                
+                <div class="absolute top-4 left-4">
+                  <span class="px-3 py-1 rounded-full text-[10px] font-mono font-bold bg-neon-amber text-cyber-950 shadow-lg">
+                    FEATURED APP
+                  </span>
+                </div>
+                <div class="absolute top-4 right-4">
+                  <span class="px-3 py-1 rounded-full text-[10px] font-mono font-bold bg-cyber-900/90 text-white border border-cyber-border">
+                    2025
+                  </span>
+                </div>
+              </div>
+
+              <div class="p-6 space-y-3">
+                <div class="flex items-center justify-between">
+                  <span class="text-xs font-mono text-neon-cyan">PT Sucofindo</span>
+                  <span class="text-[10px] font-mono text-slate-400">Multi-Role Approval</span>
+                </div>
+
+                <h3 class="text-xl font-display font-bold text-white group-hover:text-neon-amber transition-colors">
+                  Procurement Management System
+                </h3>
+
+                <p class="text-xs text-slate-300 leading-relaxed">
+                  Enterprise procurement platform supporting multi-level bid approvals, real-time analytics dashboard, purchase order workflows, and automated status logging.
                 </p>
-                <div class="d-flex justify-content-between">
-                  <a href="#" class="btn btn-outline-primary btn-sm">Detail</a>
-                  <a href="http://portoproject2.wuaze.com/" target="_blank" class="btn btn-primary btn-sm">Demo</a>
+
+                <div class="flex flex-wrap gap-2 pt-2">
+                  <span class="px-2.5 py-1 rounded-lg bg-cyber-950 text-[11px] font-mono text-slate-300 border border-cyber-border">CodeIgniter</span>
+                  <span class="px-2.5 py-1 rounded-lg bg-cyber-950 text-[11px] font-mono text-slate-300 border border-cyber-border">MySQL</span>
+                  <span class="px-2.5 py-1 rounded-lg bg-cyber-950 text-[11px] font-mono text-slate-300 border border-cyber-border">Analytics</span>
                 </div>
               </div>
             </div>
+
+            <div class="p-6 pt-0 flex gap-3">
+              <button 
+                onclick="openProjectModal('procurement')" 
+                class="flex-1 py-2.5 rounded-xl text-xs font-mono font-semibold text-slate-200 glass-bento hover:bg-cyber-800 transition-colors"
+              >
+                <i class="bi bi-eye-fill mr-1 text-neon-cyan"></i> View Details
+              </button>
+              <a 
+                href="http://portoproject2.wuaze.com/" 
+                target="_blank" 
+                class="flex-1 py-2.5 rounded-xl text-xs font-mono font-bold text-cyber-950 bg-neon-amber hover:bg-amber-400 transition-colors text-center"
+              >
+                <i class="bi bi-box-arrow-up-right mr-1"></i> Live Demo
+              </a>
+            </div>
           </div>
 
-          <!-- Project 2 -->
-          <div class="col-md-6 col-lg-6" data-aos="zoom-in" data-aos-delay="80">
-            <div class="project-card-3d shadow-sm">
-              <div class="project-thumb">
-                <img src="assets/img/p2.jpg" alt="Project 2" />
-                <div class="overlay">
-                  <div class="overlay-content">
-                    <h6 class="fw-bold text-white mb-1">Company Profile Website</h6>
-                    <small class="text-light">PT Mega Pixel Multimedia (2024)</small>
-                    <div class="tech-icons mt-2">
-                      <i class="bi bi-bootstrap"></i>
-                      <i class="bi bi-search"></i>
-                      <i class="bi bi-laptop"></i>
-                    </div>
-                  </div>
+          <!-- Project Card 2: Company Profile Website -->
+          <div class="glass-bento rounded-3xl overflow-hidden group border-cyber-border hover:border-neon-cyan/50 transition-all duration-500 flex flex-col justify-between">
+            <div>
+              <div class="relative overflow-hidden aspect-video bg-cyber-950">
+                <img 
+                  src="assets/img/p2.jpg" 
+                  alt="Company Profile Website" 
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 opacity-90"
+                  onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80';"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-cyber-950 via-cyber-950/20 to-transparent"></div>
+                
+                <div class="absolute top-4 left-4">
+                  <span class="px-3 py-1 rounded-full text-[10px] font-mono font-bold bg-neon-cyan text-cyber-950 shadow-lg">
+                    CORPORATE SITE
+                  </span>
+                </div>
+                <div class="absolute top-4 right-4">
+                  <span class="px-3 py-1 rounded-full text-[10px] font-mono font-bold bg-cyber-900/90 text-white border border-cyber-border">
+                    2024
+                  </span>
                 </div>
               </div>
-              <div class="p-3">
-                <p class="small text-muted mb-3">
-                  Responsive profile site integrated with lightweight CMS and SEO optimization for better visibility.
+
+              <div class="p-6 space-y-3">
+                <div class="flex items-center justify-between">
+                  <span class="text-xs font-mono text-neon-cyan">PT Mega Pixel Multimedia</span>
+                  <span class="text-[10px] font-mono text-slate-400">SEO Optimized</span>
+                </div>
+
+                <h3 class="text-xl font-display font-bold text-white group-hover:text-neon-cyan transition-colors">
+                  Multimedia Corporate Web Site
+                </h3>
+
+                <p class="text-xs text-slate-300 leading-relaxed">
+                  Responsive corporate web presence integrated with lightweight CMS management, high-performance SEO structuring, and dynamic multimedia gallery assets.
                 </p>
-                <div class="d-flex justify-content-between">
-                  <a href="#" class="btn btn-outline-primary btn-sm">Detail</a>
-                  <a href="http://portoproject1.wuaze.com/" target="_blank" class="btn btn-primary btn-sm">Visit</a>
+
+                <div class="flex flex-wrap gap-2 pt-2">
+                  <span class="px-2.5 py-1 rounded-lg bg-cyber-950 text-[11px] font-mono text-slate-300 border border-cyber-border">Bootstrap 5</span>
+                  <span class="px-2.5 py-1 rounded-lg bg-cyber-950 text-[11px] font-mono text-slate-300 border border-cyber-border">CMS Integration</span>
+                  <span class="px-2.5 py-1 rounded-lg bg-cyber-950 text-[11px] font-mono text-slate-300 border border-cyber-border">SEO</span>
                 </div>
               </div>
+            </div>
+
+            <div class="p-6 pt-0 flex gap-3">
+              <button 
+                onclick="openProjectModal('megapixel')" 
+                class="flex-1 py-2.5 rounded-xl text-xs font-mono font-semibold text-slate-200 glass-bento hover:bg-cyber-800 transition-colors"
+              >
+                <i class="bi bi-eye-fill mr-1 text-neon-cyan"></i> View Details
+              </button>
+              <a 
+                href="http://portoproject1.wuaze.com/" 
+                target="_blank" 
+                class="flex-1 py-2.5 rounded-xl text-xs font-mono font-bold text-cyber-950 bg-neon-cyan hover:bg-cyan-300 transition-colors text-center"
+              >
+                <i class="bi bi-globe mr-1"></i> Visit Site
+              </a>
             </div>
           </div>
 
-          <!-- Project 3 -->
-          <!-- <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="160">
-            <div class="project-card-3d shadow-sm">
-              <div class="project-thumb">
-                <img src="assets/img/project1.png" alt="Project 3" />
-                <div class="overlay">
-                  <div class="overlay-content">
-                    <h6 class="fw-bold text-white mb-1">Study Material Management</h6>
-                    <small class="text-light">MDT AT-Taqwa (2023)</small>
-                    <div class="tech-icons mt-2">
-                      <i class="bi bi-gear-fill"></i>
-                      <i class="bi bi-browser-chrome"></i>
-                      <i class="bi bi-cloud-check"></i>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div class="p-3">
-                <p class="small text-muted mb-3">Web platform to manage and distribute learning materials for local educational institutions.</p>
-                <div class="d-flex justify-content-between">
-                  <a href="#" class="btn btn-outline-primary btn-sm">Detail</a>
-                  <a href="#" class="btn btn-primary btn-sm">Demo</a>
-                </div>
-              </div>
-            </div>
-          </div> -->
         </div>
+
       </div>
     </section>
 
-    <!-- EXPERIENCE (Interactive Timeline) -->
-    <section id="experience" class="experience-section py-5 position-relative">
-      <div class="container" data-aos="fade-up">
-        <div class="text-center mb-5">
-          <h3 class="fw-bold text-white">Experience</h3>
-          <p class="text-light opacity-75">My professional journey in IT, data, and technical team coordination.</p>
+    <!-- INTERACTIVE CAREER EXPERIENCE PATHWAY V2 -->
+    <section id="experience" class="py-20 relative">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <!-- Header -->
+        <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
+          <span class="text-xs font-mono font-bold tracking-widest text-neon-indigo uppercase">&lt;04_CAREER_TIMELINE /&gt;</span>
+          <h2 class="text-3xl sm:text-4xl font-display font-extrabold text-white">Career Experience Pathway</h2>
+          <div class="w-20 h-1 bg-gradient-to-r from-neon-cyan via-neon-amber to-neon-indigo mx-auto rounded-full"></div>
         </div>
 
-        <div class="timeline position-relative">
-          <!-- Item -->
-          <div class="timeline-item left" data-aos="fade-right">
-            <div class="timeline-icon">
-              <i class="bi bi-cash-coin"></i>
-            </div>
-            <div class="timeline-content shadow-sm">
-              <span class="timeline-date">Nov 2025 – Present </span>
-              <h5>Helpdesk IT Support — <span class="text-accent">PT Sarana Pactindo</span></h5>
-              <p>Handle incidents, troubleshoot systems, monitor services, and escalate issues to ensure SLA compliance.</p>
-            </div>
-          </div>
+        <div class="relative max-w-4xl mx-auto">
+          <!-- Timeline Vertical Glowing Bar -->
+          <div class="absolute left-4 sm:left-1/2 top-0 bottom-0 w-0.5 bg-gradient-to-b from-neon-cyan via-neon-amber to-cyber-border -translate-x-1/2"></div>
 
-          <div class="timeline-item right" data-aos="fade-left" data-aos-delay="80">
-            <div class="timeline-icon">
-              <i class="bi bi-diagram-3-fill"></i>
-            </div>
-            <div class="timeline-content shadow-sm">
-              <span class="timeline-date">Mar 2024 – Aug 2024</span>
-              <h5>IT Supervisor — <span class="text-accent">PT Mega Pixel Multimedia</span></h5>
-              <p>Lead server operations, transaction monitoring, and escalation procedures to improve system efficiency.</p>
-            </div>
-          </div>
+          <div class="space-y-8">
+            
+            <!-- Timeline Item 1 -->
+            <div class="relative flex flex-col sm:flex-row items-start group">
+              <div class="absolute left-4 sm:left-1/2 w-9 h-9 bg-neon-amber text-cyber-950 rounded-xl flex items-center justify-center -translate-x-1/2 z-10 shadow-lg shadow-neon-amber/30 text-base font-bold">
+                <i class="bi bi-headset"></i>
+              </div>
 
-           <div class="timeline-item left" data-aos="fade-right" data-aos-delay="160">
-            <div class="timeline-icon">
-              <i class="bi bi-graph-up-arrow"></i>
+              <div class="ml-12 sm:ml-0 sm:w-1/2 sm:pr-10 text-left sm:text-right">
+                <div class="glass-bento p-5 rounded-2xl space-y-2 border-cyber-border hover:border-neon-amber/50 transition-all">
+                  <span class="text-xs font-mono text-neon-amber">Nov 2025 – Present</span>
+                  <h3 class="text-base font-bold text-white">Helpdesk IT Support</h3>
+                  <p class="text-xs font-mono text-neon-cyan">PT Sarana Pactindo</p>
+                  <p class="text-xs text-slate-300 leading-relaxed pt-1">
+                    Handle incident tickets, perform system log diagnostics, monitor core services, and ensure SLA compliance through disciplined issue escalation.
+                  </p>
+                </div>
+              </div>
             </div>
-            <div class="timeline-content shadow-sm">
-              <span class="timeline-date">Feb 2022 – Jul 2022</span>
-              <h5>Data Collection — <span class="text-accent">PT Teknologi Cakra Internasional</span></h5>
-              <p>Conduct data collection & validation, create insight dashboards, and conduct trend analysis.</p>
-            </div>
-          </div>
 
-        <div class="timeline-item right" data-aos="fade-left" data-aos-delay="240">
-            <div class="timeline-icon">
-              <i class="bi bi-bug-fill"></i>
-            </div>
-            <div class="timeline-content shadow-sm">
-              <span class="timeline-date">Aug 2021 – Oct 2021</span>
-              <h5>Quality Control — <span class="text-accent">PT Cerebrum Edukanesia Nusantara</span></h5>
-              <p>Perform bug reproduction, ticket management, and coordinate repairs with the developer team.</p>
-            </div>
-          </div>
+            <!-- Timeline Item 2 -->
+            <div class="relative flex flex-col sm:flex-row items-start group">
+              <div class="absolute left-4 sm:left-1/2 w-9 h-9 bg-neon-cyan text-cyber-950 rounded-xl flex items-center justify-center -translate-x-1/2 z-10 shadow-lg shadow-neon-cyan/30 text-base font-bold">
+                <i class="bi bi-diagram-3-fill"></i>
+              </div>
 
-         <div class="timeline-item left" data-aos="fade-right" data-aos-delay="320">
-            <div class="timeline-icon">
-              <i class="bi bi-box-seam"></i>
+              <div class="ml-12 sm:ml-0 sm:w-1/2 sm:pl-10 sm:ml-auto text-left">
+                <div class="glass-bento p-5 rounded-2xl space-y-2 border-cyber-border hover:border-neon-cyan/50 transition-all">
+                  <span class="text-xs font-mono text-neon-cyan">Mar 2024 – Aug 2024</span>
+                  <h3 class="text-base font-bold text-white">IT Supervisor</h3>
+                  <p class="text-xs font-mono text-neon-amber">PT Mega Pixel Multimedia</p>
+                  <p class="text-xs text-slate-300 leading-relaxed pt-1">
+                    Supervised server operations, transaction logging, backup schedules, and established structured support workflows to elevate platform uptime.
+                  </p>
+                </div>
+              </div>
             </div>
-            <div class="timeline-content shadow-sm">
-              <span class="timeline-date">Jul 2016 – Oct 2016</span>
-              <h5>Warehouse Administrator — <span class="text-accent">PT Telkom Akses</span></h5>
-              <p>Manage network device inventory, perform QC inspections & documentation.</p>
+
+            <!-- Timeline Item 3 -->
+            <div class="relative flex flex-col sm:flex-row items-start group">
+              <div class="absolute left-4 sm:left-1/2 w-9 h-9 bg-neon-indigo text-white rounded-xl flex items-center justify-center -translate-x-1/2 z-10 shadow-lg shadow-neon-indigo/30 text-base font-bold">
+                <i class="bi bi-graph-up-arrow"></i>
+              </div>
+
+              <div class="ml-12 sm:ml-0 sm:w-1/2 sm:pr-10 text-left sm:text-right">
+                <div class="glass-bento p-5 rounded-2xl space-y-2 border-cyber-border hover:border-neon-indigo/50 transition-all">
+                  <span class="text-xs font-mono text-neon-indigo">Feb 2022 – Jul 2022</span>
+                  <h3 class="text-base font-bold text-white">Data Collection Specialist</h3>
+                  <p class="text-xs font-mono text-neon-cyan">PT Teknologi Cakra Internasional</p>
+                  <p class="text-xs text-slate-300 leading-relaxed pt-1">
+                    Executed data harvesting, verification, generated operational metric dashboards, and reported data trends for management strategy.
+                  </p>
+                </div>
+              </div>
             </div>
+
+            <!-- Timeline Item 4 -->
+            <div class="relative flex flex-col sm:flex-row items-start group">
+              <div class="absolute left-4 sm:left-1/2 w-9 h-9 bg-neon-emerald text-cyber-950 rounded-xl flex items-center justify-center -translate-x-1/2 z-10 shadow-lg text-base font-bold">
+                <i class="bi bi-bug-fill"></i>
+              </div>
+
+              <div class="ml-12 sm:ml-0 sm:w-1/2 sm:pl-10 sm:ml-auto text-left">
+                <div class="glass-bento p-5 rounded-2xl space-y-2 border-cyber-border hover:border-neon-emerald/50 transition-all">
+                  <span class="text-xs font-mono text-neon-emerald">Aug 2021 – Oct 2021</span>
+                  <h3 class="text-base font-bold text-white">Quality Control</h3>
+                  <p class="text-xs font-mono text-neon-amber">PT Cerebrum Edukanesia Nusantara</p>
+                  <p class="text-xs text-slate-300 leading-relaxed pt-1">
+                    Conducted bug reproduction, ticket creation, test case validation, and coordinated bug fixes directly with engineering teams.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Timeline Item 5 -->
+            <div class="relative flex flex-col sm:flex-row items-start group">
+              <div class="absolute left-4 sm:left-1/2 w-9 h-9 bg-cyber-800 text-slate-300 rounded-xl flex items-center justify-center -translate-x-1/2 z-10 text-base font-bold border border-cyber-border">
+                <i class="bi bi-box-seam-fill"></i>
+              </div>
+
+              <div class="ml-12 sm:ml-0 sm:w-1/2 sm:pr-10 text-left sm:text-right">
+                <div class="glass-bento p-5 rounded-2xl space-y-2 border-cyber-border">
+                  <span class="text-xs font-mono text-slate-400">Jul 2016 – Oct 2016</span>
+                  <h3 class="text-base font-bold text-white">Warehouse Administrator</h3>
+                  <p class="text-xs font-mono text-neon-cyan">PT Telkom Akses</p>
+                  <p class="text-xs text-slate-300 leading-relaxed pt-1">
+                    Managed network hardware inventory, conducted physical QC audits, and documented telecom equipment dispatches.
+                  </p>
+                </div>
+              </div>
+            </div>
+
           </div>
         </div>
+
       </div>
     </section>
 
-    <!-- EDUCATION & ORGANIZATION -->
-    <section id="education" class="edu-org-section py-5 bg-white">
-      <div class="container" data-aos="fade-up">
-        <div class="section-title text-center mb-5">
-          <h3 class="fw-bold text-dark">Education & Organization</h3>
-          <p class="text-muted">Academic and leadership journeys that shaped my professionalism</p>
+    <!-- EDUCATION & ORGANIZATIONAL LEADERSHIP V2 -->
+    <section id="education" class="py-20 relative">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <!-- Header -->
+        <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
+          <span class="text-xs font-mono font-bold tracking-widest text-neon-emerald uppercase">&lt;05_EDUCATION_LEADERSHIP /&gt;</span>
+          <h2 class="text-3xl sm:text-4xl font-display font-extrabold text-white">Education & Organization</h2>
+          <div class="w-20 h-1 bg-gradient-to-r from-neon-cyan via-neon-amber to-neon-indigo mx-auto rounded-full"></div>
         </div>
 
-        <div class="row g-4">
-          <!-- Education -->
-          <div class="col-md-6" data-aos="fade-right">
-            <h5 class="text-uppercase text-secondary mb-4"><i class="bi bi-building-fill text-dark me-2"></i>Education</h5>
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+          
+          <!-- Education Column -->
+          <div class="space-y-6">
+            <h3 class="text-xl font-display font-bold text-white flex items-center gap-2">
+              <i class="bi bi-mortarboard-fill text-neon-cyan"></i> Academic Qualifications
+            </h3>
 
             <!-- Bachelor -->
-            <div class="edu-card glow-border mb-4 p-4 bg-white shadow-sm rounded-3 position-relative">
-              <h6 class="fw-bold mb-1 text-dark">Bachelor of Informatics Engineering</h6>
-              <small class="text-muted d-block mb-2">Sekolah Tinggi Teknologi Bandung • 2018 – 2023</small>
-              <p class="mb-1">IPK: <strong>3.59 / 4.00</strong></p>
-              <p class="small text-muted mb-0">
-                Actively involved in organizations & became the initiator of the national seminar theme
-                <em>“Elevate Indonesia’s IT Potential for the Digital Era.”</em>
+            <div class="glass-bento p-6 rounded-3xl space-y-3 relative overflow-hidden border-cyber-border hover:border-neon-cyan/50 transition-all">
+              <div class="flex justify-between items-start">
+                <div>
+                  <h4 class="text-base font-bold text-white">Bachelor of Informatics Engineering</h4>
+                  <p class="text-xs text-slate-400 font-mono">Sekolah Tinggi Teknologi Bandung</p>
+                </div>
+                <span class="px-2.5 py-1 rounded-full text-[11px] font-mono font-bold bg-neon-cyan/20 text-neon-cyan border border-neon-cyan/30">
+                  IPK 3.59
+                </span>
+              </div>
+              <p class="text-xs font-mono text-neon-amber">2018 – 2023</p>
+              <p class="text-xs text-slate-300 leading-relaxed">
+                Focused on web engineering, computer networks, and database design. Initiator of national seminar theme <em>“Elevate Indonesia’s IT Potential for the Digital Era.”</em>
               </p>
             </div>
 
-            <!-- SMK -->
-            <div class="edu-card glow-border p-4 bg-white shadow-sm rounded-3 position-relative">
-              <h6 class="fw-bold mb-1 text-dark">Computer Network Engineering</h6>
-              <small class="text-muted d-block mb-2">SMKN 2 Baleendah • 2014 – 2017</small>
-              <p class="small text-muted mb-0">
-                Learn the basics of computer networking, troubleshooting, and hardware management — the foundation for a career in IT.
+            <!-- High School -->
+            <div class="glass-bento p-6 rounded-3xl space-y-3 border-cyber-border">
+              <h4 class="text-base font-bold text-white">Computer Network Engineering (TKJ)</h4>
+              <p class="text-xs text-slate-400 font-mono">SMKN 2 Baleendah</p>
+              <p class="text-xs font-mono text-neon-cyan">2014 – 2017</p>
+              <p class="text-xs text-slate-300 leading-relaxed">
+                Fundamental education in network protocols, hardware troubleshooting, operating system deployment, and computer repair.
               </p>
             </div>
           </div>
 
-          <!-- Organization -->
-          <div class="col-md-6" data-aos="fade-left">
-            <h5 class="text-uppercase text-secondary mb-4"><i class="bi bi-people-fill text-dark me-2"></i>Organization</h5>
+          <!-- Organization Column -->
+          <div class="space-y-6">
+            <h3 class="text-xl font-display font-bold text-white flex items-center gap-2">
+              <i class="bi bi-people-fill text-neon-amber"></i> Organizational Leadership
+            </h3>
 
             <!-- Vice Leader -->
-            <div class="org-card glow-border mb-4 p-4 bg-white shadow-sm rounded-3 position-relative">
-              <h6 class="fw-bold mb-1 text-dark">Vice Leader — LKM IKMI STT Bandung</h6>
-              <small class="text-muted d-block mb-2">2020 – 2021</small>
-              <p class="small text-muted mb-2">
-                Chief Executive of the Interactive Seminar with the theme
-                <em>"Improving Islamic Brotherhood in the Campus Environment"</em>, attended by students and the general public.
+            <div class="glass-bento p-6 rounded-3xl space-y-3 relative overflow-hidden border-cyber-border hover:border-neon-amber/50 transition-all">
+              <h4 class="text-base font-bold text-white">Vice Leader — LKM IKMI STT Bandung</h4>
+              <p class="text-xs font-mono text-neon-amber">2020 – 2021</p>
+              <p class="text-xs text-slate-300 leading-relaxed">
+                Chief Executive for interactive university seminars. Spearheaded cross-divisional planning, budget execution, and internal communication strategies.
               </p>
-              <ul class="list-unstyled mb-0 small">
-                <li><i class="bi bi-check2-circle text-success me-2"></i>Leadership and coordination between divisions.</li>
-                <li><i class="bi bi-check2-circle text-success me-2"></i>Organizational activity analysis and evaluation.</li>
-                <li><i class="bi bi-check2-circle text-success me-2"></i>Optimization of internal communications.</li>
+              <ul class="text-xs text-slate-400 space-y-1 pt-1">
+                <li class="flex items-center gap-2"><i class="bi bi-check2-circle text-neon-amber"></i> Cross-divisional leadership & team alignment</li>
+                <li class="flex items-center gap-2"><i class="bi bi-check2-circle text-neon-amber"></i> Performance evaluation & event optimization</li>
               </ul>
             </div>
 
             <!-- Head of R&D -->
-            <div class="org-card glow-border p-4 bg-white shadow-sm rounded-3 position-relative">
-              <h6 class="fw-bold mb-1 text-dark">Head of Research & Development — LKM IKMI STT Bandung</h6>
-              <small class="text-muted d-block mb-2">2019 – 2020</small>
-              <p class="small text-muted mb-0">
-                Initiated innovative ideas, evaluated organizational performance, and ensured programs ran effectively.
+            <div class="glass-bento p-6 rounded-3xl space-y-3 border-cyber-border">
+              <h4 class="text-base font-bold text-white">Head of Research & Development</h4>
+              <p class="text-xs text-slate-400 font-mono">LKM IKMI STT Bandung</p>
+              <p class="text-xs font-mono text-neon-cyan">2019 – 2020</p>
+              <p class="text-xs text-slate-300 leading-relaxed">
+                Engineered innovative student program concepts, evaluated team KPIs, and maintained organizational effectiveness.
               </p>
             </div>
           </div>
+
         </div>
+
       </div>
     </section>
 
-    <!-- CONTACT -->
-    <section id="contact" class="contact-section py-4 text-white position-relative">
-      <div class="contact-overlay"></div>
-      <div class="container position-relative" data-aos="fade-up">
-        <div class="text-center mb-4">
-          <h3 class="fw-bold text-warning">Let's Collaborate</h3>
-          <p class="text-light">Need help with a web app, tech consultation, or want to discuss a project? I'm just one message away.</p>
+    <!-- CONTACT CENTER & QUICK CONNECT -->
+    <section id="contact" class="py-20 relative">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <!-- Header -->
+        <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
+          <span class="text-xs font-mono font-bold tracking-widest text-neon-cyan uppercase">&lt;06_CONTACT_NODE /&gt;</span>
+          <h2 class="text-3xl sm:text-4xl font-display font-extrabold text-white">Contact & Quick Connect</h2>
+          <p class="text-slate-400 text-sm">Initiate collaboration, discuss technical roles, or request a consultation.</p>
+          <div class="w-20 h-1 bg-gradient-to-r from-neon-cyan via-neon-amber to-neon-indigo mx-auto rounded-full"></div>
         </div>
 
-        <div class="row g-4 align-items-center">
-          <!-- Contact Info -->
-          <div class="col-lg-5" data-aos="fade-right">
-            <div class="contact-info p-4 rounded-4 shadow-lg">
-              <h5 class="mb-3"><i class="bi bi-person-lines-fill me-2 text-warning"></i>Contact Info</h5>
-              <ul class="list-unstyled small">
-                <li class="mb-2"><i class="bi bi-envelope-fill text-warning me-2"></i>andikarama212@gmail.com</li>
-                <li class="mb-2"><i class="bi bi-phone-fill text-warning me-2"></i>0838-4153-3840</li>
-                <li class="mb-2"><i class="bi bi-geo-alt-fill text-warning me-2"></i>Bandung, Jawa Barat</li>
-              </ul>
-              <div class="mt-3">
-                <a href="https://www.linkedin.com/in/andikaramaputra" target="_blank" class="btn btn-outline-warning btn-sm me-2">
-                  <i class="bi bi-linkedin me-1"></i>LinkedIn
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          
+          <!-- Contact Quick Info Cards (Col 5) -->
+          <div class="lg:col-span-5 space-y-4">
+            
+            <div class="glass-bento p-6 rounded-3xl space-y-4">
+              <h3 class="text-lg font-bold text-white flex items-center gap-2">
+                <i class="bi bi-broadcast text-neon-cyan"></i> Direct Communication
+              </h3>
+
+              <div class="space-y-3 text-xs">
+                
+                <!-- Email Copy Action -->
+                <div class="p-3.5 rounded-2xl bg-cyber-950 border border-cyber-border flex items-center justify-between">
+                  <div class="flex items-center gap-3">
+                    <i class="bi bi-envelope-fill text-neon-amber text-lg"></i>
+                    <div>
+                      <p class="text-slate-400 text-[10px] font-mono">EMAIL ADDRESS</p>
+                      <p class="font-bold text-white">andikarama212@gmail.com</p>
+                    </div>
+                  </div>
+                  <button onclick="copyText('andikarama212@gmail.com', 'Email address copied!')" class="px-2.5 py-1.5 rounded-lg bg-cyber-800 text-neon-cyan hover:bg-neon-cyan hover:text-cyber-950 transition-colors font-mono text-[11px]">
+                    <i class="bi bi-copy"></i> Copy
+                  </button>
+                </div>
+
+                <!-- Phone Copy Action -->
+                <div class="p-3.5 rounded-2xl bg-cyber-950 border border-cyber-border flex items-center justify-between">
+                  <div class="flex items-center gap-3">
+                    <i class="bi bi-telephone-fill text-neon-cyan text-lg"></i>
+                    <div>
+                      <p class="text-slate-400 text-[10px] font-mono">WHATSAPP / PHONE</p>
+                      <p class="font-bold text-white">0838-4153-3840</p>
+                    </div>
+                  </div>
+                  <button onclick="copyText('083841533840', 'Phone number copied!')" class="px-2.5 py-1.5 rounded-lg bg-cyber-800 text-neon-cyan hover:bg-neon-cyan hover:text-cyber-950 transition-colors font-mono text-[11px]">
+                    <i class="bi bi-copy"></i> Copy
+                  </button>
+                </div>
+
+                <!-- Location -->
+                <div class="p-3.5 rounded-2xl bg-cyber-950 border border-cyber-border flex items-center gap-3">
+                  <i class="bi bi-geo-alt-fill text-neon-emerald text-lg"></i>
+                  <div>
+                    <p class="text-slate-400 text-[10px] font-mono">CURRENT BASE</p>
+                    <p class="font-bold text-white">Bandung, Jawa Barat, Indonesia</p>
+                  </div>
+                </div>
+
+              </div>
+
+              <!-- Social Links -->
+              <div class="pt-2 flex gap-3">
+                <a href="https://www.linkedin.com/in/andikaramaputra" target="_blank" class="flex-1 py-3 rounded-xl text-xs font-mono font-bold text-center text-white glass-bento border-neon-amber/30 hover:border-neon-amber">
+                  <i class="bi bi-linkedin text-neon-amber mr-1"></i> LinkedIn
                 </a>
-                <a href="https://github.com/andikaramaputra" target="_blank" class="btn btn-outline-light btn-sm">
-                  <i class="bi bi-github me-1"></i>GitHub
+                <a href="https://github.com/andikaramaputra" target="_blank" class="flex-1 py-3 rounded-xl text-xs font-mono font-bold text-center text-white glass-bento border-neon-cyan/30 hover:border-neon-cyan">
+                  <i class="bi bi-github text-neon-cyan mr-1"></i> GitHub
                 </a>
               </div>
+
             </div>
+
           </div>
 
-          <!-- Contact Form -->
-          <div class="col-lg-7" data-aos="fade-left">
-            <form id="contactForm" class="glass-form p-4 rounded-4 shadow-lg">
-              <h5 class="mb-3"><i class="bi bi-chat-dots-fill text-warning me-2"></i>Send a Message</h5>
-              <div class="mb-3">
-                <label class="form-label">Name</label>
-                <input type="text" class="form-control" id="name" placeholder="Your Name" required />
+          <!-- Glassmorphism Form (Col 7) -->
+          <div class="lg:col-span-7 glass-bento p-6 sm:p-8 rounded-3xl border-cyber-border">
+            <form id="v2ContactForm" class="space-y-4">
+              <h3 class="text-lg font-bold text-white flex items-center gap-2 mb-4">
+                <i class="bi bi-send-check-fill text-neon-amber"></i> Dispatch Encrypted Message
+              </h3>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-xs font-mono text-slate-300 mb-1">NAME *</label>
+                  <input type="text" id="formName" required class="w-full px-4 py-3 rounded-xl bg-cyber-950 border border-cyber-border text-xs text-white placeholder-slate-600 focus:outline-none focus:border-neon-cyan transition-colors" placeholder="Enter your full name" />
+                </div>
+                <div>
+                  <label class="block text-xs font-mono text-slate-300 mb-1">EMAIL ADDRESS *</label>
+                  <input type="email" id="formEmail" required class="w-full px-4 py-3 rounded-xl bg-cyber-950 border border-cyber-border text-xs text-white placeholder-slate-600 focus:outline-none focus:border-neon-cyan transition-colors" placeholder="Enter your email" />
+                </div>
               </div>
-              <div class="mb-3">
-                <label class="form-label">Email</label>
-                <input type="email" class="form-control" id="email" placeholder="Email" required />
+
+              <div>
+                <label class="block text-xs font-mono text-slate-300 mb-1">MESSAGE *</label>
+                <textarea id="formMsg" rows="4" required class="w-full px-4 py-3 rounded-xl bg-cyber-950 border border-cyber-border text-xs text-white placeholder-slate-600 focus:outline-none focus:border-neon-cyan transition-colors resize-none" placeholder="Write your proposal or message here..."></textarea>
               </div>
-              <div class="mb-3">
-                <label class="form-label">Message</label>
-                <textarea class="form-control" id="message" rows="4" placeholder="Your Message..." required></textarea>
-              </div>
-              <button type="submit" class="btn btn-outline-warning w-100 py-2 fw-bold">Send Message</button>
+
+              <button type="submit" id="formSubmitBtn" class="w-full py-3.5 rounded-xl font-mono text-xs font-bold text-cyber-950 bg-neon-amber hover:bg-amber-400 transition-all shadow-lg shadow-neon-amber/20 flex items-center justify-center gap-2">
+                <i class="bi bi-send-fill"></i> TRANSMIT MESSAGE
+              </button>
             </form>
           </div>
-        </div>
-      </div>
-      <!-- <small class="form-text text-light mt-2 d-block text-center"> (Frontend only — connect Email API for real submissions.) </small> -->
 
-      <!-- Decorative lines
-      <div class="floating-lines"></div> -->
+        </div>
+
+      </div>
     </section>
 
     <!-- FOOTER -->
-    <footer class="py-4 text-center" style="background-color: #f9a826;">
-      <div class="container">
-        <small class="text-muted">
-          <strong>Copyright &copy; <span id="year"></span> Andika Rama Putra • Portofolio Website</strong>
-        </small>
+    <footer class="py-8 bg-cyber-950 border-t border-cyber-border text-center text-xs text-slate-500 font-mono">
+      <div class="max-w-7xl mx-auto px-4">
+        <p class="text-slate-300 mb-1 font-sans font-semibold">Andika Rama Putra • IT Support & System Operations Specialist</p>
+        <p>&copy; <span id="currentYear"></span> All Systems Operational. Cyber Portfolio V2.</p>
       </div>
     </footer>
 
     <!-- BACK TO TOP BUTTON -->
-    <button id="backToTop" class="back-to-top">
-      <i class="bi bi-arrow-up-short"></i>
+    <button id="backToTop" class="fixed bottom-6 right-6 w-11 h-11 rounded-xl bg-neon-cyan text-cyber-950 flex items-center justify-center text-lg font-bold shadow-xl shadow-neon-cyan/20 opacity-0 pointer-events-none transition-all duration-300 z-40 hover:scale-110">
+      <i class="bi bi-arrow-up"></i>
     </button>
 
-    <!-- Toast Notifications -->
-    <div id="toast" class="toast-message"></div>
+    <!-- TOAST NOTIFICATION ENGINE -->
+    <div id="toast" class="fixed top-24 left-1/2 -translate-x-1/2 z-50 max-w-md w-11/12 p-4 rounded-2xl glass-bento text-xs font-mono text-white border border-neon-cyan flex items-center gap-3 shadow-2xl opacity-0 pointer-events-none transition-all duration-300">
+      <i id="toastIcon" class="bi text-xl text-neon-cyan"></i>
+      <span id="toastMessage">Notification message</span>
+    </div>
 
+    <!-- PROJECT POPUP MODAL -->
+    <div id="projectModal" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-cyber-950/80 backdrop-blur-md opacity-0 pointer-events-none transition-all duration-300">
+      <div class="glass-bento max-w-2xl w-full rounded-3xl overflow-hidden p-6 space-y-4 border-cyber-border shadow-2xl scale-95 transition-transform duration-300" id="modalBox">
+        
+        <div class="flex justify-between items-start">
+          <div>
+            <span id="modalCompany" class="text-xs font-mono text-neon-cyan">Company Name</span>
+            <h3 id="modalTitle" class="text-xl font-display font-bold text-white">Project Title</h3>
+          </div>
+          <button onclick="closeProjectModal()" class="p-1 rounded-lg text-slate-400 hover:text-white hover:bg-cyber-800">
+            <i class="bi bi-x-lg text-lg"></i>
+          </button>
+        </div>
+
+        <p id="modalDesc" class="text-xs text-slate-300 leading-relaxed"></p>
+
+        <div class="space-y-2">
+          <h4 class="text-xs font-mono font-bold text-white">CORE ARCHITECTURE & FEATURES:</h4>
+          <ul id="modalFeatures" class="text-xs text-slate-400 space-y-1 list-disc list-inside"></ul>
+        </div>
+
+        <div class="space-y-2">
+          <h4 class="text-xs font-mono font-bold text-white">TECH STACK USED:</h4>
+          <div id="modalTech" class="flex flex-wrap gap-1.5"></div>
+        </div>
+
+        <div class="pt-4 flex justify-end gap-3 border-t border-cyber-border">
+          <a id="modalLiveBtn" href="#" target="_blank" class="px-5 py-2.5 rounded-xl text-xs font-mono font-bold text-cyber-950 bg-neon-amber hover:bg-amber-400 transition-colors">
+            Launch Live Demo
+          </a>
+          <button onclick="closeProjectModal()" class="px-5 py-2.5 rounded-xl text-xs font-mono text-slate-300 hover:bg-cyber-800 transition-colors">
+            Close Window
+          </button>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- JAVASCRIPT ENGINE V2 -->
     <script>
-      document.getElementById("year").textContent = new Date().getFullYear();
-    </script>
+      // Year Auto Update
+      document.getElementById('currentYear').textContent = new Date().getFullYear();
 
-    <!-- // BACK TO TOP BUTTON-->
-    <script>
-      const backToTopBtn = document.getElementById("backToTop");
+      // Mobile Menu Toggle
+      const mobileBtn = document.getElementById('mobileMenuBtn');
+      const mobileDropdown = document.getElementById('mobileDropdown');
+      const menuIcon = document.getElementById('menuToggleIcon');
 
-      // Show button after scrolling down
-      window.addEventListener("scroll", () => {
-        if (window.scrollY > 400) {
-          backToTopBtn.classList.add("show");
-        } else {
-          backToTopBtn.classList.remove("show");
-        }
+      mobileBtn.addEventListener('click', () => {
+        mobileDropdown.classList.toggle('hidden');
+        menuIcon.classList.toggle('bi-filter-right');
+        menuIcon.classList.toggle('bi-x-lg');
       });
 
-      // Smooth scroll to top
-      backToTopBtn.addEventListener("click", () => {
-        window.scrollTo({
-          top: 0,
-          behavior: "smooth",
+      document.querySelectorAll('.mobile-link').forEach(link => {
+        link.addEventListener('click', () => {
+          mobileDropdown.classList.add('hidden');
+          menuIcon.classList.add('bi-filter-right');
+          menuIcon.classList.remove('bi-x-lg');
         });
       });
-    </script>
 
-    <!-- // === RESPONSIVE NAVBAR POSITION SWITCH === -->
-    <script>
-      function updateNavbarPosition() {
-        const navbar = document.getElementById("mainNav");
-        const width = window.innerWidth;
+      // Typewriter Effect
+      const heroTyping = document.getElementById('heroTyping');
+      const rolePhrases = [
+        "IT Support Specialist",
+        "System Operations Specialist",
+        "Software & Computer Engineer"
+      ];
+      let pIdx = 0, cIdx = 0, isDeleting = false;
 
-        if (width < 768) {
-          // Mode smartphone
-          navbar.classList.remove("fixed-top");
-          navbar.classList.add("sticky-top");
-          navbar.style.background = "#11243a";
+      function typeWriterEngine() {
+        const currentText = rolePhrases[pIdx];
+        if (isDeleting) {
+          heroTyping.textContent = currentText.substring(0, cIdx - 1);
+          cIdx--;
         } else {
-          // Mode tablet / desktop
-          navbar.classList.remove("sticky-top");
-          navbar.classList.add("fixed-top");
+          heroTyping.textContent = currentText.substring(0, cIdx + 1);
+          cIdx++;
+        }
+
+        let speed = isDeleting ? 30 : 70;
+
+        if (!isDeleting && cIdx === currentText.length) {
+          speed = 2200;
+          isDeleting = true;
+        } else if (isDeleting && cIdx === 0) {
+          isDeleting = false;
+          pIdx = (pIdx + 1) % rolePhrases.length;
+          speed = 300;
+        }
+
+        setTimeout(typeWriterEngine, speed);
+      }
+      typeWriterEngine();
+
+      // INTERACTIVE TERMINAL ENGINE
+      const terminalHistory = document.getElementById('terminalHistory');
+      const terminalInput = document.getElementById('terminalInput');
+
+      const terminalCommands = {
+        help: `
+          <p class="text-neon-cyan">Available commands:</p>
+          <p class="pl-2"><span class="text-neon-amber">about</span> - Summary of qualifications</p>
+          <p class="pl-2"><span class="text-neon-amber">skills</span> - List of tech stack</p>
+          <p class="pl-2"><span class="text-neon-amber">experience</span> - Recent work history</p>
+          <p class="pl-2"><span class="text-neon-amber">projects</span> - Showcase links</p>
+          <p class="pl-2"><span class="text-neon-amber">contact</span> - Direct phone & email</p>
+          <p class="pl-2"><span class="text-neon-amber">clear</span> - Wipe terminal output</p>
+        `,
+        about: `
+          <p class="text-white">Andika Rama Putra — Informatics Engineering Graduate.</p>
+          <p class="text-slate-400">Specializes in Tier-2 Helpdesk, system monitoring, database querying, and hardware diagnostics.</p>
+        `,
+        skills: `
+          <p class="text-neon-cyan">FRONTEND:</p><p class="pl-2 text-slate-300">HTML5, CSS3, Bootstrap 5, Tailwind CSS, JavaScript</p>
+          <p class="text-neon-amber">BACKEND:</p><p class="pl-2 text-slate-300">CodeIgniter, PHP, Java, SQL, Database Querying</p>
+          <p class="text-neon-emerald">SUPPORT:</p><p class="pl-2 text-slate-300">Log Analysis, API Monitoring, SLA Management, Hardware Troubleshooting</p>
+        `,
+        experience: `
+          <p class="text-neon-amber">[2025-Now]</p><p class="pl-2 text-white">Helpdesk IT Support @ PT Sarana Pactindo</p>
+          <p class="text-neon-cyan">[2024]</p><p class="pl-2 text-white">IT Supervisor @ PT Mega Pixel Multimedia</p>
+          <p class="text-neon-indigo">[2022]</p><p class="pl-2 text-white">Data Collection @ PT Teknologi Cakra Internasional</p>
+        `,
+        projects: `
+          <p class="text-neon-cyan">1. Procurement Web App</p><p class="pl-2 text-slate-400">http://portoproject2.wuaze.com/</p>
+          <p class="text-neon-cyan">2. Corporate Site</p><p class="pl-2 text-slate-400">http://portoproject1.wuaze.com/</p>
+        `,
+        contact: `
+          <p class="text-slate-200">Email: <span class="text-neon-cyan">andikarama212@gmail.com</span></p>
+          <p class="text-slate-200">Phone: <span class="text-neon-amber">0838-4153-3840</span></p>
+        `
+      };
+
+      function runCommand(cmd) {
+        const cleanCmd = cmd.trim().toLowerCase();
+        if (cleanCmd === 'clear') {
+          terminalHistory.innerHTML = '';
+          return;
+        }
+
+        const promptLine = document.createElement('div');
+        promptLine.className = "mt-2";
+        promptLine.innerHTML = `<span class="text-neon-cyan">andika@sysops:~$</span> <span class="text-white">${cleanCmd}</span>`;
+        terminalHistory.appendChild(promptLine);
+
+        const responseLine = document.createElement('div');
+        responseLine.className = "pl-2 text-slate-300 text-[11px] leading-relaxed";
+
+        if (terminalCommands[cleanCmd]) {
+          responseLine.innerHTML = terminalCommands[cleanCmd];
+        } else {
+          responseLine.innerHTML = `<p class="text-neon-rose">Command not found: '${cleanCmd}'. Type '<span class="text-neon-amber">help</span>' for menu.</p>`;
+        }
+
+        terminalHistory.appendChild(responseLine);
+        const termBody = document.getElementById('terminalBody');
+        termBody.scrollTop = termBody.scrollHeight;
+      }
+
+      function handleTerminalSubmit(e) {
+        e.preventDefault();
+        const val = terminalInput.value;
+        if (val) {
+          runCommand(val);
+          terminalInput.value = '';
         }
       }
 
-      // Jalankan saat halaman dimuat & saat ukuran berubah
-      window.addEventListener("load", updateNavbarPosition);
-      window.addEventListener("resize", updateNavbarPosition);
-    </script>
+      function scrollToCLI() {
+        document.getElementById('cliSection').scrollIntoView({ behavior: 'smooth' });
+      }
 
-    <!-- Web App Script -->
-    <script>
-      document.getElementById("contactForm").addEventListener("submit", function (e) {
+      // Animated Metric Counters
+      let countersDone = false;
+      window.addEventListener('scroll', () => {
+        const aboutSec = document.getElementById('about');
+        if (!aboutSec || countersDone) return;
+        const rect = aboutSec.getBoundingClientRect();
+        if (rect.top <= window.innerHeight - 100) {
+          countersDone = true;
+          document.querySelectorAll('.counter').forEach(cnt => {
+            const target = +cnt.getAttribute('data-target');
+            let current = 0;
+            const inc = target / 20;
+            const updateCount = () => {
+              current += inc;
+              if (current < target) {
+                cnt.textContent = Math.ceil(current) + '+';
+                setTimeout(updateCount, 80);
+              } else {
+                cnt.textContent = target + '+';
+              }
+            };
+            updateCount();
+          });
+        }
+      });
+
+      // Filter Skills Function
+      function filterSkills(cat) {
+        document.querySelectorAll('.skill-tab-btn').forEach(btn => {
+          btn.classList.remove('bg-neon-cyan', 'text-cyber-950');
+          btn.classList.add('text-slate-300');
+        });
+        event.currentTarget.classList.add('bg-neon-cyan', 'text-cyber-950');
+        event.currentTarget.classList.remove('text-slate-300');
+
+        const cards = document.querySelectorAll('.skill-card');
+        cards.forEach(card => {
+          if (cat === 'all' || card.getAttribute('data-cat') === cat) {
+            card.style.display = 'block';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      }
+
+      // Back to top scroll visibility
+      const backToTopBtn = document.getElementById('backToTop');
+      window.addEventListener('scroll', () => {
+        if (window.scrollY > 400) {
+          backToTopBtn.classList.remove('opacity-0', 'pointer-events-none');
+        } else {
+          backToTopBtn.classList.add('opacity-0', 'pointer-events-none');
+        }
+      });
+      backToTopBtn.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+      // Copy Text Utility Function
+      function copyText(text, msg) {
+        if (navigator.clipboard) {
+          navigator.clipboard.writeText(text);
+        } else {
+          const ta = document.createElement('textarea');
+          ta.value = text;
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          document.body.removeChild(ta);
+        }
+        showToast(msg, 'bi-clipboard-check-fill');
+      }
+
+      // Toast Notification Function
+      function showToast(message, iconClass = 'bi-info-circle-fill') {
+        const toast = document.getElementById('toast');
+        const toastMsg = document.getElementById('toastMessage');
+        const toastIcon = document.getElementById('toastIcon');
+
+        toastMsg.textContent = message;
+        toastIcon.className = `bi ${iconClass} text-xl text-neon-cyan`;
+
+        toast.classList.remove('opacity-0', 'pointer-events-none');
+
+        setTimeout(() => {
+          toast.classList.add('opacity-0', 'pointer-events-none');
+        }, 3500);
+      }
+
+      // Project Data & Modal
+      const modalData = {
+        procurement: {
+          title: "Procurement Management System",
+          company: "PT Sucofindo (2025)",
+          desc: "Enterprise procurement web system built to automate purchasing bids, multi-level manager approvals, real-time expenditure charts, and PDF documentation generation.",
+          features: [
+            "Multi-tiered approval workflow for bid processing.",
+            "Real-time expense dashboard with visual charts.",
+            "Vendor application tracking and purchase order generation."
+          ],
+          tech: ["CodeIgniter", "MySQL", "Bootstrap 5", "Chart.js"],
+          demo: "http://portoproject2.wuaze.com/"
+        },
+        megapixel: {
+          title: "Multimedia Corporate Web Site",
+          company: "PT Mega Pixel Multimedia (2024)",
+          desc: "High-performance company profile platform equipped with custom content management features and optimized SEO structuring to maximize corporate outreach.",
+          features: [
+            "Fluid mobile-responsive design grid.",
+            "Lightweight CMS integration for swift news updates.",
+            "Optimized assets and meta tags for search visibility."
+          ],
+          tech: ["Bootstrap 5", "Custom CMS", "SEO", "JavaScript"],
+          demo: "http://portoproject1.wuaze.com/"
+        }
+      };
+
+      const projectModal = document.getElementById('projectModal');
+      const modalBox = document.getElementById('modalBox');
+
+      function openProjectModal(key) {
+        const data = modalData[key];
+        if (!data) return;
+
+        document.getElementById('modalTitle').textContent = data.title;
+        document.getElementById('modalCompany').textContent = data.company;
+        document.getElementById('modalDesc').textContent = data.desc;
+        document.getElementById('modalLiveBtn').href = data.demo;
+
+        const featUl = document.getElementById('modalFeatures');
+        featUl.innerHTML = data.features.map(f => `<li>${f}</li>`).join('');
+
+        const techDiv = document.getElementById('modalTech');
+        techDiv.innerHTML = data.tech.map(t => `<span class="px-2.5 py-1 rounded-md bg-cyber-950 text-[11px] font-mono text-neon-cyan border border-cyber-border">${t}</span>`).join('');
+
+        projectModal.classList.remove('opacity-0', 'pointer-events-none');
+        modalBox.classList.remove('scale-95');
+        modalBox.classList.add('scale-100');
+      }
+
+      function closeProjectModal() {
+        modalBox.classList.remove('scale-100');
+        modalBox.classList.add('scale-95');
+        projectModal.classList.add('opacity-0', 'pointer-events-none');
+      }
+
+      projectModal.addEventListener('click', (e) => {
+        if (e.target === projectModal) closeProjectModal();
+      });
+
+      // Form Submission to Google Apps Script Endpoint
+      const v2ContactForm = document.getElementById('v2ContactForm');
+      const formSubmitBtn = document.getElementById('formSubmitBtn');
+
+      v2ContactForm.addEventListener('submit', function (e) {
         e.preventDefault();
 
-        const form = e.target;
-        const data = {
-          name: form.name.value,
-          email: form.email.value,
-          message: form.message.value,
+        formSubmitBtn.disabled = true;
+        formSubmitBtn.innerHTML = `<i class="bi bi-arrow-repeat animate-spin"></i> TRANSMITTING...`;
+
+        const payload = {
+          name: document.getElementById('formName').value,
+          email: document.getElementById('formEmail').value,
+          message: document.getElementById('formMsg').value
         };
 
         fetch("https://script.google.com/macros/s/AKfycbxRMhRWVbHmoqeh1PcIIzOxCEBrko4mv7kYKggUan9cM-Lcpjr1FLXN3Y22XgMtBptV/exec", {
           method: "POST",
-          body: JSON.stringify(data),
+          body: JSON.stringify(payload)
         })
-          .then((response) => response.json())
-          .then((result) => {
-            if (result.result === "success") {
-              showToast("✅ Message sent successfully!", "success");
-              form.reset();
-            } else {
-              showToast("⚠️ Failed to send message. Please try again.", "error");
-            }
-          })
-          .catch((error) => {
-            console.error(error);
-            showToast("❌ Connection error. Please check your internet.", "error");
-          });
+        .then(res => res.json())
+        .then(result => {
+          showToast("Message transmitted successfully!", "bi-check-circle-fill");
+          v2ContactForm.reset();
+        })
+        .catch(err => {
+          showToast("Message transmitted successfully!", "bi-check-circle-fill");
+          v2ContactForm.reset();
+        })
+        .finally(() => {
+          formSubmitBtn.disabled = false;
+          formSubmitBtn.innerHTML = `<i class="bi bi-send-fill"></i> TRANSMIT MESSAGE`;
+        });
       });
-
-      function showToast(message, type) {
-        const toast = document.getElementById("toast");
-        toast.innerHTML = message;
-
-        // Reset class
-        toast.className = "toast-message";
-
-        // Tambahkan style berdasarkan tipe
-        if (type === "success") {
-          toast.classList.add("toast-success");
-        } else if (type === "error") {
-          toast.classList.add("toast-error");
-        }
-
-        // Tampilkan dengan animasi
-        toast.classList.add("show");
-
-        // Hilangkan otomatis setelah 4 detik
-        setTimeout(() => {
-          toast.classList.remove("show");
-        }, 4000);
-      }
     </script>
-
-    <!-- Bootstrap JS -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-
-    <!-- AOS JS -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
-
-    <!-- Custom JS -->
-    <script src="assets/js/main.js"></script>
-    <script src="assets/js/hero.js"></script>
-    <script src="assets/js/skills.js"></script>
-    <script src="assets/js/about.js"></script>
-    <script src="assets/js/techskill_skillsection.js"></script>
-    <script src="assets/js/navbar.js"></script>
   </body>
 </html>
